@@ -1,6 +1,6 @@
 {
-  "week": "2026-W44",
-  "ran_at": "2026-10-26T08:28:31.153883+00:00",
+  "week": "2026-W45",
+  "ran_at": "2026-11-02T08:30:42.623500+00:00",
   "ok": false,
   "degraded": true,
   "stale_after_days": 11,
@@ -9,28 +9,27 @@
     "openalex"
   ],
   "under_covered_sources": [
-    "biorxiv",
-    "pubmed"
+    "biorxiv"
   ],
   "source_health": [
     {
       "source": "arxiv",
       "ok": true,
-      "fetched": 167,
+      "fetched": 159,
       "expected_min": 80,
       "error": null
     },
     {
       "source": "biorxiv",
       "ok": true,
-      "fetched": 192,
+      "fetched": 239,
       "expected_min": 300,
       "error": null
     },
     {
       "source": "medrxiv",
       "ok": true,
-      "fetched": 20,
+      "fetched": 25,
       "expected_min": 20,
       "error": null
     },
@@ -44,14 +43,13 @@
     {
       "source": "pubmed",
       "ok": true,
-      "fetched": 131,
+      "fetched": 162,
       "expected_min": 150,
       "error": null
     }
   ],
   "notes": [
     "source openalex failed: all openalex queries failed: ['ChemRxiv', 'search:de novo protein design', 'search:protein nanoparticle assembly', 'search:designed protein nanomaterial']",
-    "source biorxiv returned 192, below its expected minimum of 300",
-    "source pubmed returned 131, below its expected minimum of 150"
+    "source biorxiv returned 239, below its expected minimum of 300"
   ]
 }
