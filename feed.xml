@@ -6,7 +6,126 @@
     <atom:link href="https://olivernagl.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Weekly automated literature radar for protein design, self-assembly and structural machine learning.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 09 Nov 2026 08:23:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 16 Nov 2026 08:23:03 +0000</lastBuildDate>
+    <item>
+      <title>Biomolecular design through latent reasoning with RFD4-Proteina</title>
+      <link>https://doi.org/10.64898/2026.11.12.766037</link>
+      <guid isPermaLink="false">2026-W47:10.64898/2026.11.12.766037</guid>
+      <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
+      <category>design-method</category>
+      <description>Puts sequence, modified residues, sugars, DNA and RNA into one shared chemical latent space and lets the model recur on its own output to spend extra compute on hard generations instead of a fixed-depth denoising pass, beating prior diffusion design models on success rate and throughput at once.
+
+Corley, N., …, Muratspahic · bioRxiv · 15 Nov · design-method · action: read</description>
+    </item>
+    <item>
+      <title>Pallatom2: Navigating the De Novo Protein Universe with Atom-to-Atom Modeling</title>
+      <link>https://doi.org/10.64898/2026.11.10.765209</link>
+      <guid isPermaLink="false">2026-W47:10.64898/2026.11.10.765209</guid>
+      <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
+      <category>design-method</category>
+      <description>One all-atom model handles backbone, side chains and target contacts together in a 66M-parameter network, scaling monomer generation to 1,600 residues without splitting design into separate stages.
+
+Guan, J., …, Wu, W. · bioRxiv · 15 Nov · design-method · action: read</description>
+    </item>
+    <item>
+      <title>DynamicsPLM: A Dynamics-Enriched Small Protein Language Model for Protein Variant Effect Prediction</title>
+      <link>https://doi.org/10.64898/2026.11.11.765945</link>
+      <guid isPermaLink="false">2026-W47:10.64898/2026.11.11.765945</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <category>struct-pred</category>
+      <description>A 35M-parameter model bolts explicit per-residue and pairwise molecular-dynamics heads onto a sequence encoder, so zero-shot mutation scores blend evolutionary plausibility with physical dynamics instead of picking one or the other.
+
+Dao, T. M., …, Kabir, A. · bioRxiv · 13 Nov · struct-pred · action: skim</description>
+    </item>
+    <item>
+      <title>Antibody design across observed and forecasted antigenic evolution</title>
+      <link>https://doi.org/10.64898/2026.11.10.765734</link>
+      <guid isPermaLink="false">2026-W47:10.64898/2026.11.10.765734</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <category>function-design</category>
+      <description>Optimizes one antibody paratope against several antigenic variants at once instead of chasing a single target, and the resulting antibody neutralizes an escape variant it never saw during design.
+
+Park, S., …, Hie, B. · bioRxiv · 13 Nov · function-design · action: read</description>
+    </item>
+    <item>
+      <title>Can Folding Models Tell Binders from Bluffers? Evidence from POISK: The Patent-Derived Antibody Dataset</title>
+      <link>https://doi.org/10.64898/2026.10.24.761513</link>
+      <guid isPermaLink="false">2026-W47:10.64898/2026.10.24.761513</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
+      <category>struct-pred</category>
+      <description>Six leading co-folders, from AlphaFold-Multimer to Protenix, rate patent-validated antibody binders no more confidently than engineered non-binders on a 22,494-complex patent-derived benchmark, so folding confidence is not a binding oracle.
+
+Tupikina, D., …, Abanades, B. · bioRxiv · 14 Nov · struct-pred · action: read · touches: oracles predicting whether a designed subunit assembles, without experimental positives</description>
+    </item>
+    <item>
+      <title>Beyond Sequence and Structure: Pretraining PLMs on Continuous Biophysical Fields</title>
+      <link>https://doi.org/10.64898/2026.11.09.765464</link>
+      <guid isPermaLink="false">2026-W47:10.64898/2026.11.09.765464</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
+      <category>ml-method</category>
+      <description>Pretrains a protein language model to predict each token's electrostatic field from sequence alone, and that extra physics signal pushes thermostability and disorder prediction past ESM-2 despite 18x less train/test overlap.
+
+Jiang, P., Singharoy, A. · bioRxiv · 14 Nov · ml-method · action: read</description>
+    </item>
+    <item>
+      <title>Uncovering Features of ProteinMPNN with Sparse Autoencoders</title>
+      <link>https://doi.org/10.64898/2026.11.09.765161</link>
+      <guid isPermaLink="false">2026-W47:10.64898/2026.11.09.765161</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <category>ml-method</category>
+      <description>Sparse autoencoders crack ProteinMPNN's latent space into human-readable features, and steering those activations directly produces a more thermostable antibody fragment than high-temperature MD-guided mutagenesis did.
+
+Mukkavilli, N., …, McCully, M. · bioRxiv · 13 Nov · ml-method · action: read</description>
+    </item>
+    <item>
+      <title>Cryo-EM Structure of Mycobacteriophage D29 Reveals a Specialized Portal-Capsid Junction and a Unique 13-Subunit Baseplate Collar</title>
+      <link>https://doi.org/10.64898/2026.11.10.765797</link>
+      <guid isPermaLink="false">2026-W47:10.64898/2026.11.10.765797</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <category>assembly</category>
+      <description>A real virion resolves symmetry mismatch two different ways at once: five copies of gp19.1 bridge the capsid around a 12-fold portal, while 13 copies of gp6 collar a 6-fold core through twelve distinct interfaces plus one subunit left out of the pattern entirely.
+
+Xiong, X. · bioRxiv · 13 Nov · assembly · action: read · touches: quasi-equivalence: one sequence, multiple backbone conformations by assembly slot</description>
+    </item>
+    <item>
+      <title>Evolutionary Design of Membrane-Lytic Antimicrobial Peptides with Mixture of Experts</title>
+      <link>https://doi.org/10.64898/2026.07.29.741660</link>
+      <guid isPermaLink="false">2026-W47:10.64898/2026.07.29.741660</guid>
+      <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
+      <category>function-design</category>
+      <description>A mixture-of-experts imitation-learning policy evolves random sequences into active membrane-lytic peptides through pure insert/delete/mutate moves, and a deletion-only variant shrinks peptides 36% while matching or beating potency.
+
+Dong, R., Song, C. · bioRxiv · 14 Nov · function-design · action: skim</description>
+    </item>
+    <item>
+      <title>A unique sixth-order reversible assembly of hexameric mimetic nucleic acid</title>
+      <link>https://doi.org/10.64898/2026.11.12.766261</link>
+      <guid isPermaLink="false">2026-W47:10.64898/2026.11.12.766261</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <category>assembly</category>
+      <description>Six nucleobase-bearing dipeptide strands click into a single cooperative hexamer with no detectable intermediate and a sixth-order rate law too steep to be one elementary six-body collision, implying a hidden lower-order nucleus beneath the apparent all-or-nothing assembly.
+
+Saraswathy, S. K., …, Hud, N. V. · bioRxiv · 13 Nov · assembly · action: read</description>
+    </item>
+    <item>
+      <title>Tellurium-assisted rapid synthesis of violet phosphorus via solid-phase thermal transformation.</title>
+      <link>https://doi.org/10.1126/sciadv.aek3602</link>
+      <guid isPermaLink="false">2026-W47:10.1126/sciadv.aek3602</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <category>ml-method</category>
+      <description>Violet phosphorus is the thermodynamically most stable allotrope but is kinetically inaccessible on its own; a tellurium mediator does not change the product's stability but reshapes the transition-state energy landscape, lowering the nucleation barrier so the kinetic and thermodynamic pathways converge on the same product.
+
+BLINDSPOT · Liu X, …, Yan Q · Science advances · 13 Nov · ml-method · action: track</description>
+    </item>
+    <item>
+      <title>Good to know: Ig Nobel Physics Prize, 1995</title>
+      <link>https://improbable.com/ig/winners/#1995-physics</link>
+      <guid isPermaLink="false">2026-W47:gtk:https://improbable.com/ig/winners/#1995-physics</guid>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Their rigorous analysis of soggy breakfast cereal, published in the report entitled “A Study of the Effects of Water Content on the Compaction Behaviour of Breakfast Cereal Flakes.”
+
+GOOD TO KNOW · Ig Nobel · 1995 · Ig Nobel Prizes · Annals of Improbable Research</description>
+    </item>
     <item>
       <title>Metastable Dimeric Intermediate Drives Native-like Spidroin Fibrillogenesis, while Dehydration Promotes Cross-β Transition</title>
       <link>https://doi.org/10.64898/2026.09.09.749980</link>
@@ -482,125 +601,6 @@ BLINDSPOT · Shi D, …, Gong JP · Science advances · 16 Oct · ml-method · a
       <description>Eagerly publishing research that they could not understand, that the author said was meaningless, and which claimed that reality does not exist.
 
 GOOD TO KNOW · Ig Nobel · 1996 · Ig Nobel Prizes · Annals of Improbable Research</description>
-    </item>
-    <item>
-      <title>Designing Protein Structures from Natural Language</title>
-      <link>https://arxiv.org/abs/2610.13917v1</link>
-      <guid isPermaLink="false">2026-W42:arxiv:2610.13917v1</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>design-method</category>
-      <description>Trains an all-atom generator on 1.8M structures paired with 50M+ residue-aligned captions, so you can write what you want a protein to look like or do and get a structure conditioned directly on that text, like text-to-image but for backbones.
-
-Joseph Lee, …, Pang Wei Koh · arXiv · 9 Oct · design-method · action: read</description>
-    </item>
-    <item>
-      <title>De novo protein design in an expanded chemical space</title>
-      <link>https://doi.org/10.64898/2026.10.08.757794</link>
-      <guid isPermaLink="false">2026-W42:10.64898/2026.10.08.757794</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>design-method</category>
-      <description>Loosens the pair-representation conditioning in a pretrained all-atom structure model while keeping chemical anchors fixed, so noncanonical residues and PTMs become native building blocks the generator can place and denoise around, not post-hoc substitutions.
-
-Li, Y., …, Liu, T. · bioRxiv · 9 Oct · design-method · action: read</description>
-    </item>
-    <item>
-      <title>Design of Orthogonal Far-Red, Orange and Green Fluorophore-binding Proteins for Multiplex Imaging</title>
-      <link>https://doi.org/10.1101/2025.08.03.668343</link>
-      <guid isPermaLink="false">2026-W42:10.1101/2025.08.03.668343</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>function-design</category>
-      <description>Splits a de novo dye-binding protein into two halves that only reconstitute fluorescence when both halves are present at the same subcellular location, turning a designed binder into a proximity sensor, and separately gives the binder a covalent nucleophilic-aromatic-substitution active site to lock onto its dye.
-
-Tran, L., …, Baker, D. · bioRxiv · 9 Oct · function-design · action: read</description>
-    </item>
-    <item>
-      <title>Filling the Missing Puzzle: Integrating Interaction and Evolutionary Information to Enhance Protein Fitness Prediction in Inverse Folding</title>
-      <link>https://doi.org/10.64898/2026.10.05.756918</link>
-      <guid isPermaLink="false">2026-W42:10.64898/2026.10.05.756918</guid>
-      <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
-      <category>struct-pred</category>
-      <description>Builds inverse folding around a heterogeneous residue-ligand graph fused with ESM-2 embeddings, so sequence design gets scored on whether it preserves the actual physical contacts to a bound ligand rather than backbone geometry and evolutionary likelihood alone.
-
-Wang, Z., …, Li, W. · bioRxiv · 11 Oct · struct-pred · action: read</description>
-    </item>
-    <item>
-      <title>Chain of Structures: Connecting Reasoning and Generation for Protein Design</title>
-      <link>https://doi.org/10.64898/2026.10.09.758133</link>
-      <guid isPermaLink="false">2026-W42:10.64898/2026.10.09.758133</guid>
-      <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
-      <category>enzyme</category>
-      <description>Alternates a language-reasoning model and a structure-generation model round by round, catalytic core then active site then global backbone then full sequence, so each reasoning step directly conditions the next generation step and the resulting geometry feeds back into the next reasoning decision.
-
-Cai, Q., …, Zhang, Z. · bioRxiv · 11 Oct · enzyme · action: read</description>
-    </item>
-    <item>
-      <title>kitAb: an automated framework for assay-specific antibody developability modeling and large-scale landscape analysis</title>
-      <link>https://doi.org/10.64898/2026.10.09.750540</link>
-      <guid isPermaLink="false">2026-W42:10.64898/2026.10.09.750540</guid>
-      <pubDate>Sun, 11 Oct 2026 00:00:00 +0000</pubDate>
-      <category>function-design</category>
-      <description>Instead of one fixed developability score, fits a separate regression per assay from 59 interpretable descriptors, because which physicochemical property actually predicts an assay's readout turns out to depend entirely on which assay you're predicting.
-
-Trofimova, E., …, Ramensky, V. · bioRxiv · 11 Oct · function-design · action: skim</description>
-    </item>
-    <item>
-      <title>AutoHMD: Scalable and Accurate Validation of Antibody-Antigen Complexes by Heated Molecular Dynamics.</title>
-      <link>https://doi.org/10.1093/bioinformatics/btag757</link>
-      <guid isPermaLink="false">2026-W42:10.1093/bioinformatics/btag757</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>struct-pred</category>
-      <description>Reheats antibody-antigen docking poses and watches which ones hold their interface together under thermal stress, since near-native complexes stay stable while wrong poses fall apart, succeeding where static scoring functions can't tell the two apart.
-
-Souza JS, …, Silva JHM · Bioinformatics (Oxford, England) · 9 Oct · struct-pred · action: skim</description>
-    </item>
-    <item>
-      <title>The CAHRA Challenge: A Community-Wide Assessment of Cryo-EM Heterogeneous Reconstruction Algorithms</title>
-      <link>https://doi.org/10.64898/2026.09.15.751515</link>
-      <guid isPermaLink="false">2026-W42:10.64898/2026.09.15.751515</guid>
-      <pubDate>Sat, 10 Oct 2026 00:00:00 +0000</pubDate>
-      <category>wetlab-method</category>
-      <description>Builds three separate benchmark datasets that each isolate one normally-entangled failure mode of cryo-EM heterogeneity analysis, compositional mixtures, continuous conformational flexibility, and pose-conformation confound, so algorithms can finally be scored against ground truth on each one independently.
-
-Feathers, J. R., …, Zhong, E. · bioRxiv · 10 Oct · wetlab-method · action: skim</description>
-    </item>
-    <item>
-      <title>Masked Diffusion Language Agents for Tool-Integrated Chemical Reasoning</title>
-      <link>https://arxiv.org/abs/2610.13330v1</link>
-      <guid isPermaLink="false">2026-W42:arxiv:2610.13330v1</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>ml-method</category>
-      <description>Instead of generating a reasoning-plus-tool-call trajectory left to right, denoises the whole interleaved trajectory at once, so each tool-use decision is made with the full context of what comes before and after it rather than only what came before.
-
-Mengdi Liu, …, Shiguang Shan · arXiv · 9 Oct · ml-method · action: track</description>
-    </item>
-    <item>
-      <title>De Novo Design of Flavoproteins with Controlled Excited State Dynamics</title>
-      <link>https://doi.org/10.64898/2026.10.08.757584</link>
-      <guid isPermaLink="false">2026-W42:10.64898/2026.10.08.757584</guid>
-      <pubDate>Sat, 10 Oct 2026 00:00:00 +0000</pubDate>
-      <category>enzyme</category>
-      <description>Folds QM/MM MD and time-dependent DFT excited-state calculations directly into the design loop, not just post-hoc characterization, so the same thermostable scaffold with and without a heme-binding site lets them dial flavin redox and excited-state behavior while X-ray confirms near-angstrom design accuracy.
-
-Anderson, R., …, Mulholland, A. J. · bioRxiv · 10 Oct · enzyme · action: read</description>
-    </item>
-    <item>
-      <title>How Fluctuations Control Chiral Symmetry Breaking in Reacting Mixtures of Chiral Molecules</title>
-      <link>https://arxiv.org/abs/2610.13523v1</link>
-      <guid isPermaLink="false">2026-W42:arxiv:2610.13523v1</guid>
-      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
-      <category>ml-method</category>
-      <description>This models chiral symmetry breaking in small reacting populations as a stochastic, fluctuation-driven selection problem rather than a thermodynamic one, deriving how finite-population noise decides which of several equivalent states a system commits to and how long that commitment takes.
-
-BLINDSPOT · Leonardo Silva-Dias, Christoph A. Weber · arXiv · 9 Oct · ml-method · action: track</description>
-    </item>
-    <item>
-      <title>Good to know: Aspartate Transcarbamoylase</title>
-      <link>https://pdb101.rcsb.org/motm/215</link>
-      <guid isPermaLink="false">2026-W42:gtk:https://pdb101.rcsb.org/motm/215</guid>
-      <pubDate>Sun, 18 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Key biosynthetic enzymes are regulated by their ultimate products through allosteric motions.
-
-GOOD TO KNOW · Molecule of the Month #215 · RCSB PDB-101 · illustration by David S. Goodsell</description>
     </item>
   </channel>
 </rss>
