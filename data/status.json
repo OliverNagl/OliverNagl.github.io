@@ -1,30 +1,27 @@
 {
-  "week": "2026-W47",
-  "ran_at": "2026-11-16T08:23:03.366444+00:00",
-  "ok": false,
+  "week": "2026-W48",
+  "ran_at": "2026-11-23T08:26:23.039470+00:00",
+  "ok": true,
   "degraded": true,
   "stale_after_days": 11,
-  "message": "Sources failed: openalex. Coverage for this week is incomplete.",
-  "failed_sources": [
-    "openalex"
-  ],
+  "message": "Under expected volume: biorxiv, medrxiv. Coverage may be incomplete.",
+  "failed_sources": [],
   "under_covered_sources": [
     "biorxiv",
-    "medrxiv",
-    "pubmed"
+    "medrxiv"
   ],
   "source_health": [
     {
       "source": "arxiv",
       "ok": true,
-      "fetched": 149,
+      "fetched": 203,
       "expected_min": 80,
       "error": null
     },
     {
       "source": "biorxiv",
       "ok": true,
-      "fetched": 199,
+      "fetched": 139,
       "expected_min": 300,
       "error": null
     },
@@ -37,23 +34,21 @@
     },
     {
       "source": "openalex",
-      "ok": false,
-      "fetched": 0,
+      "ok": true,
+      "fetched": 233,
       "expected_min": 100,
-      "error": "all openalex queries failed: ['ChemRxiv', 'search:de novo protein design', 'search:protein nanoparticle assembly', 'search:designed protein nanomaterial']"
+      "error": null
     },
     {
       "source": "pubmed",
       "ok": true,
-      "fetched": 125,
+      "fetched": 180,
       "expected_min": 150,
       "error": null
     }
   ],
   "notes": [
-    "source openalex failed: all openalex queries failed: ['ChemRxiv', 'search:de novo protein design', 'search:protein nanoparticle assembly', 'search:designed protein nanomaterial']",
-    "source biorxiv returned 199, below its expected minimum of 300",
-    "source medrxiv returned 10, below its expected minimum of 20",
-    "source pubmed returned 125, below its expected minimum of 150"
+    "source biorxiv returned 139, below its expected minimum of 300",
+    "source medrxiv returned 10, below its expected minimum of 20"
   ]
 }

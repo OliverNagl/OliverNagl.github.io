@@ -6,7 +6,126 @@
     <atom:link href="https://olivernagl.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Weekly automated literature radar for protein design, self-assembly and structural machine learning.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 16 Nov 2026 08:23:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 08:26:23 +0000</lastBuildDate>
+    <item>
+      <title>GENECraft: A Function- and Prior-Constrained Discrete Dynamical System for Controllable Regulatory DNA Design</title>
+      <link>https://doi.org/10.64898/2026.11.16.767190</link>
+      <guid isPermaLink="false">2026-W48:10.64898/2026.11.16.767190</guid>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <category>design-method</category>
+      <description>Runs inference-time optimization over continuous nucleotide logits with a genomic language model and a functional oracle pulling in different directions, decoding discrete DNA only at the end so plausibility and activity never have to be traded off mid-generation.
+
+Wang, J., …, Li, S. Z. · bioRxiv · 22 Nov · design-method · action: read</description>
+    </item>
+    <item>
+      <title>Hierarchical Hybrid-Coordinate Flow Matching for Accurate and Physically Plausible Apo-to-Holo Protein Generation</title>
+      <link>https://arxiv.org/abs/2611.27162v1</link>
+      <guid isPermaLink="false">2026-W48:arxiv:2611.27162v1</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <category>struct-pred</category>
+      <description>Generates sparse C-alpha anchors in Cartesian space, then fills the gaps in internal coordinates constrained to the apo C-alpha distances, so the lever-arm error of pure internal-coordinate decoding never gets the chance to accumulate.
+
+Minjong Kim, …, Juyong Lee · arXiv · 20 Nov · struct-pred · action: skim</description>
+    </item>
+    <item>
+      <title>Sequence-Derived Geometric Priors Enable Controllable Generation of Intrinsically Disordered Protein Ensembles</title>
+      <link>https://doi.org/10.64898/2026.11.19.768000</link>
+      <guid isPermaLink="false">2026-W48:10.64898/2026.11.19.768000</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <category>struct-pred</category>
+      <description>Swap the predicted geometric prior for the reference one and median radius-of-gyration error drops from 8.78% to 1.89%, pinning the ensemble generator's whole bottleneck to prior estimation rather than decoding.
+
+Jang, W., Shin, W.-H. · bioRxiv · 20 Nov · struct-pred · action: skim</description>
+    </item>
+    <item>
+      <title>E2Former-V3: Atom-Role-Aware Equivariant Interatomic Potentials</title>
+      <link>https://arxiv.org/abs/2611.27111v1</link>
+      <guid isPermaLink="false">2026-W48:arxiv:2611.27111v1</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <category>ml-method</category>
+      <description>Gives every atom a chemical-role-assigned latent width and update count instead of treating hydrogens the same as the atoms that actually need the compute, and still matches state-of-the-art force accuracy at nearly twice the throughput.
+
+Frank Peng, …, Jia Zhang · arXiv · 20 Nov · ml-method · action: read</description>
+    </item>
+    <item>
+      <title>GenNA: Conditional generation of nucleotide sequences guided by natural language annotations.</title>
+      <link>https://doi.org/10.1126/sciadv.aej1481</link>
+      <guid isPermaLink="false">2026-W48:10.1126/sciadv.aej1481</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      <category>design-method</category>
+      <description>Pretrains one autoregressive model on 416 billion characters of nucleotide sequence paired with natural-language gene descriptions, so a species label or a mutation shows up as a perplexity spike without ever being told the rule.
+
+Shen Y, …, Chen M · Science advances · 18 Nov · design-method · action: skim</description>
+    </item>
+    <item>
+      <title>Hybrid protein-foldamer assemblies</title>
+      <link>https://doi.org/10.5282/edoc.37905</link>
+      <guid isPermaLink="false">2026-W48:10.5282/edoc.37905</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <category>assembly</category>
+      <description>Treats quinoline-based aromatic foldamers as an orthogonal, abiotic building block that can still dock into protein assembly logic, swapping biodegradability for a scaffold that just sits there chemically unbothered.
+
+Johannes Sigl · Universitätsbibliothek der LMU · 20 Nov · assembly · action: skim</description>
+    </item>
+    <item>
+      <title>Bayesian optimisation and graph-based rheology enable sequence-dependent modelling of DNA materials</title>
+      <link>https://doi.org/10.1038/s41524-026-02378-2</link>
+      <guid isPermaLink="false">2026-W48:10.1038/s41524-026-02378-2</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <category>assembly</category>
+      <description>Chains oxDNA-parameterized nanostar flexibility into a coarse bead-spring model and Bayesian-optimizes it, so sequence choice becomes a lever on emergent network rheology rather than just on binding energy.
+
+Aaron Gadzekpo, Lennart Hilbert · npj Computational Materials · 20 Nov · assembly · action: skim</description>
+    </item>
+    <item>
+      <title>Generative design of antibody Fc interactions by deep mutational learning</title>
+      <link>https://doi.org/10.1101/2025.10.10.681689</link>
+      <guid isPermaLink="false">2026-W48:10.1101/2025.10.10.681689</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <category>function-design</category>
+      <description>Screens over 400 million Fc variants against eight Fc-receptors at once, turning the long-standing problem of overlapping receptor-binding surfaces into a map you can read programmable engagement patterns off of.
+
+Irvine, E. B., …, Reddy, S. T. · bioRxiv · 20 Nov · function-design · action: skim</description>
+    </item>
+    <item>
+      <title>Defining the molecular interaction between influenza hemagglutinin and MHC-II</title>
+      <link>https://doi.org/10.64898/2026.07.17.738765</link>
+      <guid isPermaLink="false">2026-W48:10.64898/2026.07.17.738765</guid>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+      <category>wetlab-method</category>
+      <description>Pseudovirus deep mutational scanning finds the mutations that strengthen HA-MHCII binding, and those same mutations hand King lab a 3.4-angstrom cryo-EM structure showing the interface sits nowhere near the sialic acid pocket.
+
+Dadonaite, B., …, Bloom, J. D. · bioRxiv · 21 Nov · wetlab-method · action: skim</description>
+    </item>
+    <item>
+      <title>Super-resolved mass photometry reveals the dissociation pathways of individual protein complexes</title>
+      <link>https://doi.org/10.64898/2026.11.14.766467</link>
+      <guid isPermaLink="false">2026-W48:10.64898/2026.11.14.766467</guid>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+      <category>wetlab-method</category>
+      <description>Links each single-molecule mass-photometry landing event to its eventual fate, so a precursor-product spectrum shows exactly how and when an oligomer falls apart rather than just confirming its mass.
+
+O'Shea, A. R., …, Benesch, J. L. P. · bioRxiv · 21 Nov · wetlab-method · action: read · touches: negative-example construction for design-quality regression</description>
+    </item>
+    <item>
+      <title>Revealing the growth of structural length in glass-forming liquids without using dynamical information</title>
+      <link>https://arxiv.org/abs/2611.27231v1</link>
+      <guid isPermaLink="false">2026-W48:arxiv:2611.27231v1</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <category>ml-method</category>
+      <description>Glass physics trains a GNN plus Grad-CAM to extract a structural order parameter that predicts dynamical heterogeneity directly from a single static configuration, with no dynamical trajectory data used at either training or inference time.
+
+BLINDSPOT · Min Liu, …, Takeshi Kawasaki · arXiv · 20 Nov · ml-method · action: track</description>
+    </item>
+    <item>
+      <title>Good to know: DNA Helicase</title>
+      <link>https://pdb101.rcsb.org/motm/168</link>
+      <guid isPermaLink="false">2026-W48:gtk:https://pdb101.rcsb.org/motm/168</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <description>DNA helicase pries apart the two strands in a DNA double helix, powered by ATP
+
+GOOD TO KNOW · Molecule of the Month #168 · RCSB PDB-101 · illustration by David S. Goodsell</description>
+    </item>
     <item>
       <title>Biomolecular design through latent reasoning with RFD4-Proteina</title>
       <link>https://doi.org/10.64898/2026.11.12.766037</link>
@@ -482,125 +601,6 @@ BLINDSPOT · Indira Barros, …, Indrani Chakraborty · arXiv · 23 Oct · ml-me
       <description>Sirtuin activation is being explored as a way to slow aging.
 
 GOOD TO KNOW · Molecule of the Month #213 · RCSB PDB-101 · illustration by David S. Goodsell</description>
-    </item>
-    <item>
-      <title>MYC targeted de novo binders impair tumor growth</title>
-      <link>https://doi.org/10.64898/2026.10.15.758618</link>
-      <guid isPermaLink="false">2026-W43:10.64898/2026.10.15.758618</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <category>function-design</category>
-      <description>Designed binders target conserved intrinsically disordered epitopes on MYC itself, depleting MYC-dependent tumor cells across five cancer models where small molecules have never worked.
-
-McNamara-Bordewick, N. K., …, Baker, D. · bioRxiv · 16 Oct · function-design · action: read</description>
-    </item>
-    <item>
-      <title>Complex enzyme active site scaffolding by iteratively detuned catalytic guidance</title>
-      <link>https://doi.org/10.64898/2026.10.02.756307</link>
-      <guid isPermaLink="false">2026-W43:10.64898/2026.10.02.756307</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <category>enzyme</category>
-      <description>Fades classifier-free guidance on RF3 over repeated design cycles so a sequence settles into satisfying several catalytic-geometry constraints at once, instead of fighting them simultaneously.
-
-Qian, T., …, Baker, D. · bioRxiv · 16 Oct · enzyme · action: read</description>
-    </item>
-    <item>
-      <title>Generative steering to adapt proteins beyond native biological contexts</title>
-      <link>https://doi.org/10.1101/2025.07.11.664238</link>
-      <guid isPermaLink="false">2026-W43:10.1101/2025.07.11.664238</guid>
-      <pubDate>Sun, 18 Oct 2026 00:00:00 +0000</pubDate>
-      <category>design-method</category>
-      <description>A test-time annealing sampler converts secreted human renin into an active cytosolic protease and strips HLA-binder epitopes from antibody fragments, without retraining the generator.
-
-Zhang, X., …, Gao, X. J. · bioRxiv · 18 Oct · design-method · action: read</description>
-    </item>
-    <item>
-      <title>Structural analysis of de novo-designed binders targeting the closed state of HSP90.</title>
-      <link>https://doi.org/10.1016/j.str.2026.09.007</link>
-      <guid isPermaLink="false">2026-W43:10.1016/j.str.2026.09.007</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <category>design-method</category>
-      <description>Cryo-EM confirms BindCraft's predicted structures atom-for-atom, and the two designed binders selectively lock HSP90's closed conformation, a state no small-molecule inhibitor has ever reached.
-
-Srivastava D, …, Artemyev NO · Structure (London, England : 1993) · 16 Oct · design-method · action: read</description>
-    </item>
-    <item>
-      <title>Rigidity-Aware Geometric Pretraining for Protein Design and Conformational Ensembles</title>
-      <link>https://doi.org/10.64898/2026.03.02.708991</link>
-      <guid isPermaLink="false">2026-W43:10.64898/2026.03.02.708991</guid>
-      <pubDate>Sun, 18 Oct 2026 00:00:00 +0000</pubDate>
-      <category>ml-method</category>
-      <description>Pretrains on 432K AlphaFold-DB structures under simulated rigid-body perturbations before generative finetuning, front-loading geometric understanding instead of learning it incidentally from design labels.
-
-Ni, Z., …, Liu, S. · bioRxiv · 18 Oct · ml-method · action: skim</description>
-    </item>
-    <item>
-      <title>De novo design of metalloenzymes using Metal Mer</title>
-      <link>https://doi.org/10.64898/2026.10.13.758590</link>
-      <guid isPermaLink="false">2026-W43:10.64898/2026.10.13.758590</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <category>enzyme</category>
-      <description>Metal Mer maps backbone geometry directly onto statistically preferred metal-coordination modes, then builds the catalytic core around the product, reaching &gt;99% ee on 13 substrates with no directed evolution.
-
-Shan, C., …, Lu, L. · bioRxiv · 16 Oct · enzyme · action: read</description>
-    </item>
-    <item>
-      <title>Seq2Pocket: Augmenting protein language models for spatially consistent binding site prediction.</title>
-      <link>https://doi.org/10.1093/bioinformatics/btag778</link>
-      <guid isPermaLink="false">2026-W43:10.1093/bioinformatics/btag778</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <category>struct-pred</category>
-      <description>Smooths residue-level pLM binding-site predictions with embedding-aware post-processing so the output pocket is one contiguous patch instead of scattered false fragments.
-
-Škrhák V, …, Hoksza D · Bioinformatics (Oxford, England) · 16 Oct · struct-pred · action: skim</description>
-    </item>
-    <item>
-      <title>GOLD: Geometric Optimized Latent Diffusion for Structure-Aware RNA Inverse Folding</title>
-      <link>https://arxiv.org/abs/2610.22992v1</link>
-      <guid isPermaLink="false">2026-W43:arxiv:2610.22992v1</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <category>ml-method</category>
-      <description>Projects discrete RNA sequence and continuous side-chain angles into one shared latent manifold, so backbone and sequence co-diffuse instead of being generated in separate, incompatible spaces.
-
-Qi Si, …, Yuan Cheng · arXiv · 16 Oct · ml-method · action: skim</description>
-    </item>
-    <item>
-      <title>Relation-Aware Graph-Hypergraph Networks for Antibody Sequence-Structure Co-Design</title>
-      <link>https://doi.org/10.64898/2026.10.12.758263</link>
-      <guid isPermaLink="false">2026-W43:10.64898/2026.10.12.758263</guid>
-      <pubDate>Sun, 18 Oct 2026 00:00:00 +0000</pubDate>
-      <category>function-design</category>
-      <description>Models the antibody-antigen interface as a hypergraph instead of pairwise edges, so cooperative multi-residue effects in CDR design finally have an architecture built for them.
-
-Wei, J., …, GUO, J. · bioRxiv · 18 Oct · function-design · action: read</description>
-    </item>
-    <item>
-      <title>LigRNA: High-accuracy prediction of RNA-ligand binding sites via dynamic chemical complementarity and language model encoding</title>
-      <link>https://doi.org/10.64898/2026.10.15.759315</link>
-      <guid isPermaLink="false">2026-W43:10.64898/2026.10.15.759315</guid>
-      <pubDate>Sat, 17 Oct 2026 00:00:00 +0000</pubDate>
-      <category>struct-pred</category>
-      <description>Encodes ligands as attributed molecular graphs rather than fixed fingerprints, then cross-attends them against structure-aware RNA embeddings to predict exact binding residues instead of just binding or not.
-
-Wang, X., …, Xiong, P. · bioRxiv · 17 Oct · struct-pred · action: skim</description>
-    </item>
-    <item>
-      <title>Kinetic-driven microphase separation and vitrification of crowded hydrogels with associative bonds.</title>
-      <link>https://doi.org/10.1126/sciadv.aed8808</link>
-      <guid isPermaLink="false">2026-W43:10.1126/sciadv.aed8808</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 +0000</pubDate>
-      <category>ml-method</category>
-      <description>A crowded associative-bond hydrogel resolves into either homogeneous vitrification or confined microphase separation depending purely on the competing timescales of elastic relaxation versus diffusive demixing along the approach trajectory, not on which state is the free-energy minimum.
-
-BLINDSPOT · Shi D, …, Gong JP · Science advances · 16 Oct · ml-method · action: track</description>
-    </item>
-    <item>
-      <title>Good to know: Ig Nobel Literature Prize, 1996</title>
-      <link>https://improbable.com/ig/winners/#1996-literature</link>
-      <guid isPermaLink="false">2026-W43:gtk:https://improbable.com/ig/winners/#1996-literature</guid>
-      <pubDate>Sun, 25 Oct 2026 00:00:00 +0000</pubDate>
-      <description>Eagerly publishing research that they could not understand, that the author said was meaningless, and which claimed that reality does not exist.
-
-GOOD TO KNOW · Ig Nobel · 1996 · Ig Nobel Prizes · Annals of Improbable Research</description>
     </item>
   </channel>
 </rss>
