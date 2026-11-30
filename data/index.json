@@ -1,7 +1,34 @@
 {
-  "generated_at": "2026-11-23T08:26:23.086302+00:00",
-  "latest": "2026-W48",
+  "generated_at": "2026-11-30T08:25:21.129397+00:00",
+  "latest": "2026-W49",
   "weeks": [
+    {
+      "week": "2026-W49",
+      "from": "2026-11-27",
+      "to": "2026-12-06",
+      "generated_at": "2026-11-30T08:25:21.072222+00:00",
+      "degraded": true,
+      "stats": {
+        "fetched": 842,
+        "new": 819,
+        "shortlisted": 243,
+        "scored": 243,
+        "rejected": 576
+      },
+      "front_page": 10,
+      "backlog": 81,
+      "categories": [
+        "assembly",
+        "delivery",
+        "design-method",
+        "enzyme",
+        "function-design",
+        "immunogen",
+        "ml-method",
+        "struct-pred",
+        "wetlab-method"
+      ]
+    },
     {
       "week": "2026-W48",
       "from": "2026-11-20",

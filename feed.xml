@@ -6,7 +6,126 @@
     <atom:link href="https://olivernagl.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Weekly automated literature radar for protein design, self-assembly and structural machine learning.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 08:26:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:25:21 +0000</lastBuildDate>
+    <item>
+      <title>Generating proteins with computationally predicted functions and multiple states via multimodal diffusion</title>
+      <link>https://doi.org/10.1038/s42256-026-01329-2</link>
+      <guid isPermaLink="false">2026-W49:10.1038/s42256-026-01329-2</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>design-method</category>
+      <description>One diffusion model scaffolds a carbonic-anhydrase active site so it's predicted active in one conformation and silenced by a calcium effector in another, from the same sequence.
+
+Bowen Jing, …, Bonnie Berger · Nature Machine Intelligence · 27 Nov · design-method · action: read · touches: quasi-equivalence: one sequence, multiple backbone conformations by assembly slot</description>
+    </item>
+    <item>
+      <title>Conditional Dirichlet Flow Matching for exploring the sequence space of protein families</title>
+      <link>https://doi.org/10.64898/2026.11.26.769518</link>
+      <guid isPermaLink="false">2026-W49:10.64898/2026.11.26.769518</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <category>design-method</category>
+      <description>Trained on a single MSA in under ten minutes, Dirichlet flow matching generates family-preserving homologues and can be steered straight to a target fluorescence color.
+
+Andersson, S., …, Andre, I. · bioRxiv · 28 Nov · design-method · action: read</description>
+    </item>
+    <item>
+      <title>Supramolecular protein block copolymers encode presynaptic active-zone nanolattices.</title>
+      <link>https://doi.org/10.1038/s41565-026-02340-9</link>
+      <guid isPermaLink="false">2026-W49:10.1038/s41565-026-02340-9</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>assembly</category>
+      <description>Two synaptic scaffold proteins reconstituted outside neurons self-assemble into a hexagonal nanodot lattice, and block-copolymer theory predicts the lattice spacing from nothing but their binding stoichiometry.
+
+Sakamoto H, Shimobayashi SF · Nature nanotechnology · 27 Nov · assembly · action: read</description>
+    </item>
+    <item>
+      <title>Computational design of antimicrobial peptide nanopores.</title>
+      <link>https://doi.org/10.1038/s41589-026-02269-z</link>
+      <guid isPermaLink="false">2026-W49:10.1038/s41589-026-02269-z</guid>
+      <pubDate>Mon, 03 Aug 2026 00:00:00 +0000</pubDate>
+      <category>function-design</category>
+      <description>MD-guided negative design turns 52 modular helix templates into membrane-spanning barrel-stave pores that clear drug-resistant Acinetobacter in living animals.
+
+Deb R, …, Vácha R · Nature chemical biology · 3 Aug · function-design · action: read · touches: negative-example construction for design-quality regression</description>
+    </item>
+    <item>
+      <title>Template-based RNA structure prediction advanced through a blind code competition</title>
+      <link>https://doi.org/10.64898/2025.12.30.696949</link>
+      <guid isPermaLink="false">2026-W49:10.64898/2025.12.30.696949</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <category>struct-pred</category>
+      <description>Across a blind RNA-folding competition with 1700 teams, old-fashioned template mining beat every deep-learning entry, and stitching the winning Kaggle strategies together builds a model that beats them all individually.
+
+Lee, Y., …, Kryshtafovyc · bioRxiv · 29 Nov · struct-pred · action: track</description>
+    </item>
+    <item>
+      <title>De Novo-Designed Alpha-Helical Proteins Enable Ligand-Directed Spectral Tuning</title>
+      <link>https://doi.org/10.64898/2026.11.26.769376</link>
+      <guid isPermaLink="false">2026-W49:10.64898/2026.11.26.769376</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>function-design</category>
+      <description>A compact alpha-helical pocket — not GFP's usual beta-barrel — activates a fluorogen and retunes its emission from red to green just by swapping the ligand, with no change to the protein.
+
+Jiale Liu, …, Luhua Lai · bioRxiv (Cold Spring Harbor Laboratory) · 27 Nov · function-design · action: read</description>
+    </item>
+    <item>
+      <title>Identification of fibril-forming antimicrobial peptides reveals structural plasticity and diverse amyloid architectures</title>
+      <link>https://doi.org/10.1038/s41467-026-79584-5</link>
+      <guid isPermaLink="false">2026-W49:10.1038/s41467-026-79584-5</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>assembly</category>
+      <description>Computationally selected antimicrobial peptides turn out to moonlight as amyloids, and cryo-EM catches one forming a radially symmetric six-chain cross-beta ring while another stays monomeric before fibrillizing.
+
+Peleg Ragonis-Bachar, …, Meytal Landau · Nature Communications · 27 Nov · assembly · action: read · touches: quasi-equivalence: one sequence, multiple backbone conformations by assembly slot</description>
+    </item>
+    <item>
+      <title>DASTevolve: Evolving executable protein-design programs with large language models</title>
+      <link>https://doi.org/10.64898/2026.11.25.769346</link>
+      <guid isPermaLink="false">2026-W49:10.64898/2026.11.25.769346</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <category>ml-method</category>
+      <description>Splits a design task into a functional tree of objectives and a structural tree of allowed edits, then lets an LLM rewrite the program against both — beating a single-tree controller by 10 points of ESMFold pLDDT on a binder redesign.
+
+Zhao, Y., …, Hsieh, C.-Y. · bioRxiv · 28 Nov · ml-method · action: read</description>
+    </item>
+    <item>
+      <title>PanPPI: ranking-trained protein embeddings for proteome-scale interaction screening</title>
+      <link>https://doi.org/10.64898/2026.11.27.769337</link>
+      <guid isPermaLink="false">2026-W49:10.64898/2026.11.27.769337</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+      <category>struct-pred</category>
+      <description>Embeds each protein once with a ranking loss, so scoring 0.75 million pairs a minute on one GPU still recovers most of AlphaFold-Multimer's confident hits.
+
+Fremin, B., Ronda, C. · bioRxiv · 28 Nov · struct-pred · action: read</description>
+    </item>
+    <item>
+      <title>Symmetry Slippage in Equivariant ML: Creation, Computation, and Corrections</title>
+      <link>https://arxiv.org/abs/2611.36912v1</link>
+      <guid isPermaLink="false">2026-W49:arxiv:2611.36912v1</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>ml-method</category>
+      <description>Names the failure where an architecture quietly realizes symmetries nobody asked for, traces it to three specific design choices, and finds it already hiding in nine active research areas.
+
+Jacob Hume, …, Michael Bronstein · arXiv · 27 Nov · ml-method · action: read · touches: symmetry-native / tied-ASU diffusion for icosahedral assemblies, operator-conditioned sparse attention over symmetry images</description>
+    </item>
+    <item>
+      <title>Size asymmetry and dynamic cluster persistence in quasi-two-dimensional colloids with competitive interactions</title>
+      <link>https://arxiv.org/abs/2611.36794v1</link>
+      <guid isPermaLink="false">2026-W49:arxiv:2611.36794v1</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+      <category>ml-method</category>
+      <description>Brownian-dynamics simulations of quasi-2D colloidal mixtures with magnetically tunable short-range attraction and long-range repulsion show that cluster microstructure can be classified by complementary structural and topological descriptors computed directly from simulated configurations, with no labeled 'successful assembly' outcome ever supplied.
+
+BLINDSPOT · Chieh-Chih George Yeh, …, Thomas M. Truskett · arXiv · 27 Nov · ml-method · action: track</description>
+    </item>
+    <item>
+      <title>Good to know: Ig Nobel Acoustics Prize, 2006</title>
+      <link>https://improbable.com/ig/winners/#2006-acoustics</link>
+      <guid isPermaLink="false">2026-W49:gtk:https://improbable.com/ig/winners/#2006-acoustics</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Conducting experiments to learn why people dislike the sound of fingernails scraping on a blackboard.
+
+GOOD TO KNOW · Ig Nobel · 2006 · Ig Nobel Prizes · Annals of Improbable Research</description>
+    </item>
     <item>
       <title>GENECraft: A Function- and Prior-Constrained Discrete Dynamical System for Controllable Regulatory DNA Design</title>
       <link>https://doi.org/10.64898/2026.11.16.767190</link>
@@ -482,125 +601,6 @@ BLINDSPOT · Kuznetsov, A. V. · bioRxiv · 1 Nov · ml-method · action: track<
       <description>Investigating whether it is effective for employees to use Voodoo dolls to retaliate against abusive bosses.
 
 GOOD TO KNOW · Ig Nobel · 2018 · Ig Nobel Prizes · Annals of Improbable Research</description>
-    </item>
-    <item>
-      <title>Astrolabe: Programmable all-atom biomolecular design through cross-context coordination and structural intervention</title>
-      <link>https://doi.org/10.64898/2026.10.19.760047</link>
-      <guid isPermaLink="false">2026-W44:10.64898/2026.10.19.760047</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-      <category>design-method</category>
-      <description>Treats a design target as a set of independently scored molecular contexts that get synchronized in a closed loop, so one sequence can be re-coordinated across chains and states instead of being frozen after a single structure-prediction pass.
-
-Zeng, Z., Xu, C. · bioRxiv · 23 Oct · design-method · action: read · touches: quasi-equivalence: one sequence, multiple backbone conformations by assembly slot</description>
-    </item>
-    <item>
-      <title>NUViT: Vision Transformers for Fourier Space Data</title>
-      <link>https://arxiv.org/abs/2610.32041v1</link>
-      <guid isPermaLink="false">2026-W44:arxiv:2610.32041v1</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-      <category>ml-method</category>
-      <description>Rebuilds ViT tokenization and positional encoding around frequency and phase instead of a Cartesian patch grid, so it reads Fourier-space data like cryo-EM heterogeneity maps on their own terms.
-
-Jeffrey Gu, …, Ellen D. Zhong · arXiv · 23 Oct · ml-method · action: track · touches: operator-conditioned sparse attention over symmetry images</description>
-    </item>
-    <item>
-      <title>Projected Gradient Descent for Hallucination-Based Protein Binder Design</title>
-      <link>https://doi.org/10.64898/2026.10.22.760942</link>
-      <guid isPermaLink="false">2026-W44:10.64898/2026.10.22.760942</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-      <category>design-method</category>
-      <description>Swaps softmax-logit gradient descent for projected gradient descent directly on the amino-acid simplex, so residues the softmax had already suppressed can re-enter the design instead of staying stuck near zero.
-
-Ross, M., …, Wells, J. · bioRxiv · 23 Oct · design-method · action: read</description>
-    </item>
-    <item>
-      <title>Computational De Novo Design of Miniprotein Candidate Neutralizers Targeting the IL-23 Cytokine Subunit p19</title>
-      <link>https://arxiv.org/abs/2610.32779v1</link>
-      <guid isPermaLink="false">2026-W44:arxiv:2610.32779v1</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-      <category>function-design</category>
-      <description>972 RFdiffusion/ProteinMPNN designs against IL-23 p19 all score as bad interfaces by ipSAE, and the earlier "binders don't fold" verdict on this target turns out to be single-sequence ColabFold under-rating pLDDT by about 56 points.
-
-Raghav Paladugu, Fardina Fathmiul Alam · arXiv · 23 Oct · function-design · action: read · touches: oracles predicting whether a designed subunit assembles, without experimental positives</description>
-    </item>
-    <item>
-      <title>Structure and antigenicity of the 2026 Bundibugyo virus glycoprotein</title>
-      <link>https://doi.org/10.64898/2026.10.22.761020</link>
-      <guid isPermaLink="false">2026-W44:10.64898/2026.10.22.761020</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-      <category>immunogen</category>
-      <description>Cryo-EM of a 2026-outbreak Bundibugyo glycoprotein bound to EBOV-515 shows the antibody cross-protects by double-blocking NPC1 engagement and glycan-cap cleavage, not just by freezing the prefusion state.
-
-Addetia, A., …, Veesler, D. · bioRxiv · 23 Oct · immunogen · action: skim</description>
-    </item>
-    <item>
-      <title>Sequence-only antigen context improves modeling of antibody hypervariable regions</title>
-      <link>https://doi.org/10.64898/2026.10.19.760314</link>
-      <guid isPermaLink="false">2026-W44:10.64898/2026.10.19.760314</guid>
-      <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
-      <category>function-design</category>
-      <description>Swap in a non-binding decoy antigen and a sequence-only model that actually learned antigen conditioning should notice; most don't, this one does.
-
-Ashraf, F. B., Lonardi, S. · bioRxiv · 24 Oct · function-design · action: read</description>
-    </item>
-    <item>
-      <title>Classical quantum chemical solution of the FeMo-cofactor model to chemical accuracy and its implications.</title>
-      <link>https://doi.org/10.1126/sciadv.aeg7106</link>
-      <guid isPermaLink="false">2026-W44:10.1126/sciadv.aeg7106</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0000</pubDate>
-      <category>enzyme</category>
-      <description>Classical coupled-cluster plus DMRG reaches chemical accuracy on the FeMo-cofactor ground state by ranking competing single-configuration states, the exact problem quantum computing was supposed to be needed for.
-
-Zhai H, …, Chan GK · Science advances · 21 Oct · enzyme · action: cite</description>
-    </item>
-    <item>
-      <title>Trajectory Matching: Discrete Flow Matching with Structured Actions</title>
-      <link>https://arxiv.org/abs/2610.32602v1</link>
-      <guid isPermaLink="false">2026-W44:arxiv:2610.32602v1</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-      <category>ml-method</category>
-      <description>Conditions discrete flow matching on the whole action sequence between two states instead of just the endpoints, so edits that resize or restructure the object (not just swap a residue) get a proper simulation-free training target.
-
-Niklas Kemper, …, Stephan Günnemann · arXiv · 23 Oct · ml-method · action: read</description>
-    </item>
-    <item>
-      <title>Phase diagrams for biophysical fitness landscape design</title>
-      <link>https://doi.org/10.1101/2025.09.10.675274</link>
-      <guid isPermaLink="false">2026-W44:10.1101/2025.09.10.675274</guid>
-      <pubDate>Sun, 25 Oct 2026 00:00:00 +0000</pubDate>
-      <category>immunogen</category>
-      <description>Derives a closed-form phase diagram for reshaping a viral surface protein's fitness landscape with antibody concentration as the tunable knob, turning escape-suppression design from simulation into analytical theory.
-
-Mohanty, V., Shakhnovich, E. · bioRxiv · 25 Oct · immunogen · action: cite</description>
-    </item>
-    <item>
-      <title>Tuning inhibitor susceptibility of human 4-hydroxyphenylpyruvate dioxygenase to rescue tyrosine catabolism in the presence of β-triketones</title>
-      <link>https://doi.org/10.64898/2026.10.22.760921</link>
-      <guid isPermaLink="false">2026-W44:10.64898/2026.10.22.760921</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-      <category>enzyme</category>
-      <description>Directed evolution finds HPD substitutions that keep the enzyme catalytically active while the drug nitisinone is still sitting in its pocket, rather than just resisting the drug outright.
-
-Neuckermans, J., …, De Kock, J. · bioRxiv · 23 Oct · enzyme · action: skim</description>
-    </item>
-    <item>
-      <title>Field Directed Assembly of Anisotropic Composite Pacman Colloids into Reconfigurable Architectures</title>
-      <link>https://arxiv.org/abs/2610.32872v1</link>
-      <guid isPermaLink="false">2026-W44:arxiv:2610.32872v1</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
-      <category>ml-method</category>
-      <description>Patchy hematite-TPM colloids with directional magnetic patches switch between distinct multi-particle architectures purely by tuning external field frequency/amplitude, with no change to particle chemistry.
-
-BLINDSPOT · Indira Barros, …, Indrani Chakraborty · arXiv · 23 Oct · ml-method · action: track</description>
-    </item>
-    <item>
-      <title>Good to know: Sirtuins</title>
-      <link>https://pdb101.rcsb.org/motm/213</link>
-      <guid isPermaLink="false">2026-W44:gtk:https://pdb101.rcsb.org/motm/213</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Sirtuin activation is being explored as a way to slow aging.
-
-GOOD TO KNOW · Molecule of the Month #213 · RCSB PDB-101 · illustration by David S. Goodsell</description>
     </item>
   </channel>
 </rss>
