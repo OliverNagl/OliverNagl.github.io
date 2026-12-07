@@ -1,56 +1,54 @@
 {
-  "week": "2026-W49",
-  "ran_at": "2026-11-30T08:25:21.079013+00:00",
+  "week": "2026-W50",
+  "ran_at": "2026-12-07T08:29:36.109891+00:00",
   "ok": true,
   "degraded": true,
   "stale_after_days": 11,
-  "message": "Under expected volume: biorxiv, medrxiv, pubmed. Coverage may be incomplete.",
+  "message": "Under expected volume: biorxiv, medrxiv. Coverage may be incomplete.",
   "failed_sources": [],
   "under_covered_sources": [
     "biorxiv",
-    "medrxiv",
-    "pubmed"
+    "medrxiv"
   ],
   "source_health": [
     {
       "source": "arxiv",
       "ok": true,
-      "fetched": 182,
+      "fetched": 193,
       "expected_min": 80,
       "error": null
     },
     {
       "source": "biorxiv",
       "ok": true,
-      "fetched": 225,
+      "fetched": 129,
       "expected_min": 300,
       "error": null
     },
     {
       "source": "medrxiv",
       "ok": true,
-      "fetched": 18,
+      "fetched": 15,
       "expected_min": 20,
       "error": null
     },
     {
       "source": "openalex",
       "ok": true,
-      "fetched": 274,
+      "fetched": 246,
       "expected_min": 100,
       "error": null
     },
     {
       "source": "pubmed",
       "ok": true,
-      "fetched": 143,
+      "fetched": 159,
       "expected_min": 150,
       "error": null
     }
   ],
   "notes": [
-    "source biorxiv returned 225, below its expected minimum of 300",
-    "source medrxiv returned 18, below its expected minimum of 20",
-    "source pubmed returned 143, below its expected minimum of 150"
+    "source biorxiv returned 129, below its expected minimum of 300",
+    "source medrxiv returned 15, below its expected minimum of 20"
   ]
 }
