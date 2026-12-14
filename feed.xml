@@ -6,7 +6,126 @@
     <atom:link href="https://olivernagl.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Weekly automated literature radar for protein design, self-assembly and structural machine learning.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 08:29:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 08:25:59 +0000</lastBuildDate>
+    <item>
+      <title>Toward Bounded Recursive Self-Improvement in Protein Design</title>
+      <link>https://doi.org/10.64898/2026.12.01.770703</link>
+      <guid isPermaLink="false">2026-W51:10.64898/2026.12.01.770703</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <category>design-method</category>
+      <description>A 9B-parameter protein-design LLM mines its own failures against a functional knowledge graph to write its next training curriculum, and after two self-improvement rounds the supervised checkpoint beats both Claude Opus 5 and the lab-data reference on ProTrek validation score.
+
+Zhang, H., …, Bai, L. · bioRxiv · 13 Dec · design-method · action: read</description>
+    </item>
+    <item>
+      <title>Mechanistic Interpretability of Antibody Language Models Using SAEs.</title>
+      <link>https://doi.org/10.1093/bioinformatics/btag923</link>
+      <guid isPermaLink="false">2026-W51:10.1093/bioinformatics/btag923</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>struct-pred</category>
+      <description>The sparse-autoencoder latent most correlated with a target antibody V-gene steers generation toward it no better than a random latent; the latent that actually works is the one picked by which amino acids its decoder favors, not by its labeled concept.
+
+Haque R, …, Deane CM · Bioinformatics (Oxford, England) · 11 Dec · struct-pred · action: read</description>
+    </item>
+    <item>
+      <title>Interface mimicry enables proteome-scale interaction discovery and modeling beyond coevolution</title>
+      <link>https://doi.org/10.64898/2026.12.09.771118</link>
+      <guid isPermaLink="false">2026-W51:10.64898/2026.12.09.771118</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>struct-pred</category>
+      <description>Structurally unrelated proteins across the human interactome repeatedly reuse the same local interface geometry, and that reuse pattern alone calls host-pathogen and small-molecule-induced interactions sight-unseen.
+
+Shuhao Xiao, …, Bruno E. Correia · bioRxiv (Cold Spring Harbor Laboratory) · 11 Dec · struct-pred · action: skim</description>
+    </item>
+    <item>
+      <title>Group-wise Geometric Guidance for RFdiffusion</title>
+      <link>https://arxiv.org/abs/2612.17854v1</link>
+      <guid isPermaLink="false">2026-W51:arxiv:2612.17854v1</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>design-method</category>
+      <description>Steers a single RFdiffusion trajectory to satisfy several homologous receptors at once by taking a smooth maximum over their aligned clash losses at inference time, no retraining, and one shared sequence meets AlphaFold3's confidence bar across every homolog in 7 of 9 tested groups.
+
+Xingyuan Zhang · arXiv · 11 Dec · design-method · action: read · touches: symmetry-native / tied-ASU diffusion for icosahedral assemblies</description>
+    </item>
+    <item>
+      <title>A PLUM Job: Peptide modeLs for Understanding and engineering antiMicrobial therapeutics</title>
+      <link>https://doi.org/10.1093/bioadv/vbag369</link>
+      <guid isPermaLink="false">2026-W51:10.1093/bioadv/vbag369</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>function-design</category>
+      <description>Splits the antimicrobial-peptide latent space into separate function, length, and residual-context axes, so each can be dialed independently instead of hoping one entangled latent carries all three at once.
+
+Priyanka Banerjee, …, Oliver Eulenstein · Bioinformatics Advances · 11 Dec · function-design · action: skim</description>
+    </item>
+    <item>
+      <title>Robust kagome superlattice self-assembly via geometric selection</title>
+      <link>https://arxiv.org/abs/2612.18520v1</link>
+      <guid isPermaLink="false">2026-W51:arxiv:2612.18520v1</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>assembly</category>
+      <description>A simple geometric rule on monomer shape, irrespective of convexity or symmetry, locks in a kagome-compatible local motif that reliably propagates into lattice-scale order, with pore size set by local coordination rather than monomer size.
+
+Ruijian Zhu, Yanting Wang · arXiv · 11 Dec · assembly · action: read · touches: oracles predicting whether a designed subunit assembles, without experimental positives</description>
+    </item>
+    <item>
+      <title>Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting</title>
+      <link>https://arxiv.org/abs/2612.18959v1</link>
+      <guid isPermaLink="false">2026-W51:arxiv:2612.18959v1</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>ml-method</category>
+      <description>Shows diffusion, inductive moment matching, and one-step drifting models are the same transport family at different settings of two dials, step count and a density-power exponent, and that noise injection rather than raw-sample evaluation is what keeps the gradient flow exact at every setting.
+
+Rui Wang · arXiv · 11 Dec · ml-method · action: read</description>
+    </item>
+    <item>
+      <title>Steering protein language models at single-residue resolution accelerates low-N protein engineering</title>
+      <link>https://doi.org/10.64898/2026.12.11.773280</link>
+      <guid isPermaLink="false">2026-W51:10.64898/2026.12.11.773280</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>ml-method</category>
+      <description>Replaces mean-pooled regression with a per-residue, dynamic-margin ranking objective for steering protein language models, pushing top-1% hit enrichment in low-data directed-evolution campaigns from EVOLVEpro's 3.2-fold to 4.6-fold alone and 5.5-fold when ensembled.
+
+Feller, A. L., …, Wilke, C. O. · bioRxiv · 12 Dec · ml-method · action: read · touches: negative-example construction for design-quality regression</description>
+    </item>
+    <item>
+      <title>Inferring effective interactions from multicomponent phase coexistence</title>
+      <link>https://doi.org/10.64898/2026.12.10.772934</link>
+      <guid isPermaLink="false">2026-W51:10.64898/2026.12.10.772934</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>assembly</category>
+      <description>A rank-one approximation to the Flory-Huggins interaction matrix turns measured phase-coexistence compositions directly into pairwise contact energies, recovering nucleosome interaction strengths that track histone marks from condense-seq data alone.
+
+Athreya, A., …, Zhang, B. · bioRxiv · 12 Dec · assembly · action: read</description>
+    </item>
+    <item>
+      <title>Epistasis generates antigen-specific tradeoffs and reshapes accessible maturation paths in HIV-1 bnAbs</title>
+      <link>https://doi.org/10.64898/2026.12.09.772662</link>
+      <guid isPermaLink="false">2026-W51:10.64898/2026.12.09.772662</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>immunogen</category>
+      <description>combinatorial affinity landscapes reveal epistatic tradeoffs in HIV bnAb maturation
+
+Patel, J. R., …, Ascensao, J. A. · bioRxiv · 11 Dec · immunogen</description>
+    </item>
+    <item>
+      <title>Faceted micelles with near-atomic precision in water</title>
+      <link>https://doi.org/10.26434/chemrxiv.15013810/v1</link>
+      <guid isPermaLink="false">2026-W51:10.26434/chemrxiv.15013810/v1</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>ml-method</category>
+      <description>Faceted micelles shows that organic amphiphiles, normally dynamic and polydisperse in solution, can be forced into discrete, near-atomically precise faceted lattices by a 'self-constrained assembly' strategy, with cryo-EM resolving the kinetic pathway and showing how small subunit modifications switch which single discrete morphology is selected out of several possible ones.
+
+BLINDSPOT · Shixing Lei, …, Jia Tian · ChemRxiv · 11 Dec · ml-method · action: track</description>
+    </item>
+    <item>
+      <title>Good to know: Ig Nobel Note Prize, 2017</title>
+      <link>https://improbable.com/ig/winners/#2017-note</link>
+      <guid isPermaLink="false">2026-W51:gtk:https://improbable.com/ig/winners/#2017-note</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Jiwon Han was a high school student when he wrote the paper, at Korean Minjok Leadership Academy, Gangwon-do, Republic of Korea.
+
+GOOD TO KNOW · Ig Nobel · 2017 · Ig Nobel Prizes · Annals of Improbable Research</description>
+    </item>
     <item>
       <title>Reaction-encoded structural plasticity in peptide nanofibrils for adaptive supramolecular catalysis</title>
       <link>https://doi.org/10.1038/s41565-026-02322-x</link>
@@ -482,125 +601,6 @@ BLINDSPOT · Liu X, …, Yan Q · Science advances · 13 Nov · ml-method · act
       <description>Their rigorous analysis of soggy breakfast cereal, published in the report entitled “A Study of the Effects of Water Content on the Compaction Behaviour of Breakfast Cereal Flakes.”
 
 GOOD TO KNOW · Ig Nobel · 1995 · Ig Nobel Prizes · Annals of Improbable Research</description>
-    </item>
-    <item>
-      <title>Metastable Dimeric Intermediate Drives Native-like Spidroin Fibrillogenesis, while Dehydration Promotes Cross-β Transition</title>
-      <link>https://doi.org/10.64898/2026.09.09.749980</link>
-      <guid isPermaLink="false">2026-W46:10.64898/2026.09.09.749980</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <category>assembly</category>
-      <description>A metastable dimer with a dry, solvent-excluded core nucleates spidroin fibrillogenesis; only once denaturant drops enough to expose its surface polyalanine blocks do dimers pair end-to-end into beta-sheet-linked fibrils.
-
-Kajimoto, H., …, Kamikubo, H. · bioRxiv · 6 Nov · assembly · action: read</description>
-    </item>
-    <item>
-      <title>pLM-bVAE: protein language model-enhanced binary representation improves quantum annealing-based protein sequence design</title>
-      <link>https://doi.org/10.64898/2026.11.05.764447</link>
-      <guid isPermaLink="false">2026-W46:10.64898/2026.11.05.764447</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <category>design-method</category>
-      <description>Feeds protein language model representations into the binary VAE that quantum annealers optimize sequences over, in place of the raw encodings bVAE was built for, lifting both reconstruction accuracy and binary encoding quality.
-
-Ueda, H. H., …, Saito, Y. · bioRxiv · 6 Nov · design-method · action: track</description>
-    </item>
-    <item>
-      <title>Spatial control of enzyme orientation at the lipid droplet interface enables regio- and chemoselective metabolic flux.</title>
-      <link>https://doi.org/10.1126/sciadv.aeg5924</link>
-      <guid isPermaLink="false">2026-W46:10.1126/sciadv.aeg5924</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <category>enzyme</category>
-      <description>Anchoring motifs flip an enzyme's orientation at the lipid-droplet interface, cytosol-facing or droplet-facing, turning which way a protein points into the design handle for selective multienzyme flux.
-
-Son SH, …, Lee JY · Science advances · 6 Nov · enzyme · action: read</description>
-    </item>
-    <item>
-      <title>Learning Strand-Equivariant Tokenizations of DNA with MirrorDNA</title>
-      <link>https://doi.org/10.64898/2026.11.04.764207</link>
-      <guid isPermaLink="false">2026-W46:10.64898/2026.11.04.764207</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <category>ml-method</category>
-      <description>Builds a tokenizer whose token boundaries are provably mirror-symmetric under reverse-complementing, so the DNA language model gives identical answers on both strands by construction rather than by hoping training gets there.
-
-Datta, N., …, Rahman, M. S. · bioRxiv · 6 Nov · ml-method · action: track</description>
-    </item>
-    <item>
-      <title>Joint protein-DNA language modeling enables prediction and engineering of DNA recognition specificity</title>
-      <link>https://doi.org/10.64898/2026.11.05.763984</link>
-      <guid isPermaLink="false">2026-W46:10.64898/2026.11.05.763984</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <category>design-method</category>
-      <description>Continues pretraining ESM2 on paired protein-DNA sequences with a shared encoder and masking that oversamples DNA-binding domains, so one model scores both sides of a binding pair instead of needing separate encoders for each molecule.
-
-Xiong, Y., …, Wei, W. · bioRxiv · 6 Nov · design-method · action: read</description>
-    </item>
-    <item>
-      <title>CoMoFlow: Controllable Protein Conformational Ensemble Generation via Explicit Collective-Mode Modeling</title>
-      <link>https://arxiv.org/abs/2611.09548v1</link>
-      <guid isPermaLink="false">2026-W46:arxiv:2611.09548v1</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <category>struct-pred</category>
-      <description>Builds protein-specific collective modes from the equilibrium structure and conditions SE(3) flow matching on sampled coefficients of those modes, so the model generates the coordinated motion MD explores instead of inferring it implicitly.
-
-Yusong Wang, …, Mingkun Xu · arXiv · 6 Nov · struct-pred · action: read</description>
-    </item>
-    <item>
-      <title>Learning Generative Dynamics for 3D Molecule Generation via Sequential Neuro-Symbolic Constraints</title>
-      <link>https://arxiv.org/abs/2611.09142v1</link>
-      <guid isPermaLink="false">2026-W46:arxiv:2611.09142v1</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <category>ml-method</category>
-      <description>3D molecule diffusion resolves macroscopic geometry before microscopic chemistry on its own, so SensDiff enforces symbolic constraints in that same coarse-to-fine order instead of applying them all at once.
-
-Zhuoran Li, …, Wanyu Lin · arXiv · 6 Nov · ml-method · action: track</description>
-    </item>
-    <item>
-      <title>Lysenin Induced Membrane Curvature on Erythrocytes and Nanoporous Mica Free Standing Membranes</title>
-      <link>https://doi.org/10.64898/2026.11.05.764486</link>
-      <guid isPermaLink="false">2026-W46:10.64898/2026.11.05.764486</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <category>assembly</category>
-      <description>Beta-pore-forming lysenin oligomers don't just perforate the membrane, they actively curve it into rigid, dome-like supramolecular structures, visualized directly on engineered nanoporous mica free-standing membranes.
-
-Lafargue, E., …, Casuso, I. · bioRxiv · 6 Nov · assembly · action: read</description>
-    </item>
-    <item>
-      <title>Generative Models for Novel Enzymatic Reactions: How Far Do They Go?</title>
-      <link>https://doi.org/10.64898/2026.11.05.759793</link>
-      <guid isPermaLink="false">2026-W46:10.64898/2026.11.05.759793</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <category>enzyme</category>
-      <description>A structure-conditioned generative model outputs the full reactant-product pair from the enzyme alone, succeeding on a reaction-disjoint benchmark where fingerprint-similarity baselines like RxnPred quietly fail to recover the exact unseen reaction.
-
-R, R., …, Raman, K. · bioRxiv · 6 Nov · enzyme · action: read</description>
-    </item>
-    <item>
-      <title>Covalent remodeling of CRBN creates a non-canonical neosubstrate interface with NTAQ1.</title>
-      <link>https://doi.org/10.1016/j.str.2026.10.007</link>
-      <guid isPermaLink="false">2026-W46:10.1016/j.str.2026.10.007</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <category>function-design</category>
-      <description>covalent CRBN remodeling creates non-canonical neosubstrate degrader interface
-
-de la Peña AH, …, Jones LH · Structure (London, England : 1993) · 6 Nov · function-design</description>
-    </item>
-    <item>
-      <title>Increased Crystal Nucleation in the Glassy State of a Polymer/Water Mixture</title>
-      <link>https://arxiv.org/abs/2611.09456v1</link>
-      <guid isPermaLink="false">2026-W46:arxiv:2611.09456v1</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <category>ml-method</category>
-      <description>Below the glass transition of a PMEA/water mixture, crystal nucleation rate rises instead of falling, peaking about 10 K under Tg -- the opposite of classical nucleation theory's prediction that reduced molecular mobility suppresses nucleation at low temperature.
-
-BLINDSPOT · Mika Kobayashi, …, Masaru Tanaka · arXiv · 6 Nov · ml-method · action: track</description>
-    </item>
-    <item>
-      <title>Good to know: Citric Acid Cycle</title>
-      <link>https://pdb101.rcsb.org/motm/154</link>
-      <guid isPermaLink="false">2026-W46:gtk:https://pdb101.rcsb.org/motm/154</guid>
-      <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Eight enzymes form a cyclic pathway for energy production and biosynthesis
-
-GOOD TO KNOW · Molecule of the Month #154 · RCSB PDB-101 · illustration by David S. Goodsell</description>
     </item>
   </channel>
 </rss>

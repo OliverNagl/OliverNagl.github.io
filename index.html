@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>2026-W50 · Assembling concepts</title>
+<title>2026-W51 · Assembling concepts</title>
 <meta name="description" content="Weekly automated literature radar for protein design, self-assembly and structural machine learning.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,16 +38,16 @@
 <main class="page">
 
 <div class="issue-head">
-  <h1>Week 50</h1>
+  <h1>Week 51</h1>
     <div class="issue-dates">
-      4 December – 13 December 2026
-      <span class="sep">·</span>201 papers screened
+      11 December – 20 December 2026
+      <span class="sep">·</span>265 papers screened
     </div>
 </div>
 
 <div class="banner warn">
   This run was degraded — some of the literature was not seen.
-    <ul><li>biorxiv returned 129, below its expected minimum of 300</li><li>medrxiv returned 15, below its expected minimum of 20</li></ul>
+    <ul><li>biorxiv returned 182, below its expected minimum of 300</li><li>medrxiv returned 19, below its expected minimum of 20</li></ul>
 </div>
 
 
@@ -57,27 +57,73 @@
     <span class="count label">max 2 per category</span>
   </div>
   <div class="entries">
-<article class="entry" style="--cat: var(--c-assembly, var(--muted));">
+<article class="entry" style="--cat: var(--c-design-method, var(--muted));">
   <div class="entry-top">
-<span class="action action-read">read</span>    <span class="cat">Self-assembly &amp; nanomaterials</span>
+<span class="action action-read">read</span>    <span class="cat">De novo design methodology</span>
     <span class="right">
-      <span class="score" title="Ranking score">1.79</span>
+      <span class="score" title="Ranking score">1.87</span>
     </span>
   </div>
 
-  <h3><a href="https://doi.org/10.1038/s41565-026-02322-x" rel="noopener">Reaction-encoded structural plasticity in peptide nanofibrils for adaptive supramolecular catalysis</a></h3>
+  <h3><a href="https://doi.org/10.64898/2026.12.01.770703" rel="noopener">Toward Bounded Recursive Self-Improvement in Protein Design</a></h3>
 
   <p class="byline">
-Maximilian Schuler, …, Tanja Weil<span class="sep">·</span>    Nature Nanotechnology<span class="sep">·</span>4 Dec
+Zhang, H., …, Bai, L.<span class="sep">·</span>    bioRxiv<span class="sep">·</span>13 Dec
   </p>
 
-    <p class="why">A native-chemical-ligation-style reaction remodels peptide building blocks mid-assembly, so the path the nanofibrils take, not just the final sequence, decides which catalytically active architecture they end up locked into.</p>
+    <p class="why">A 9B-parameter protein-design LLM mines its own failures against a functional knowledge graph to write its next training curriculum, and after two self-improvement rounds the supervised checkpoint beats both Claude Opus 5 and the lab-data reference on ProTrek validation score.</p>
 
 
 
   <div class="links">
-<a href="https://doi.org/10.1038/s41565-026-02322-x" rel="noopener">doi</a><a href="https://www.nature.com/articles/s41565-026-02322-x.pdf" rel="noopener">pdf</a>    <span class="spacer"></span>
-      <details class="abstract"><summary>abstract</summary><p>Supramolecular assemblies can mimic features of enzymes, but synthetic catalysts lack the structural adaptability that enables biological systems to respond. Here we show that chemical reactions can couple molecular transformation to structural reorganization, creating adaptive catalytic peptide assemblies. Inspired by native chemical ligation, a reaction modifies peptide building blocks as they assemble, allowing the composition and organization of nanofibrils to evolve with reaction progress. By controlling the reaction stoichiometry, we access distinct structural states with varying degrees of order and catalytic activity. Cryogenic electron microscopy shows that reaction-driven assembly can generate highly ordered architectures that are inaccessible when the final products are assembled. Crucially, the pathway of assembly, rather than the molecular structure alone, determines the resulting catalytic state. These findings demonstrate that reaction-coupled assembly can encode structural plasticity into synthetic catalysts, providing a route towards supramolecular systems that more closely recapitulate the dynamic, pathway-dependent behaviour of natural enzymes.</p></details>
+<a href="https://doi.org/10.64898/2026.12.01.770703" rel="noopener">doi</a><a href="https://www.biorxiv.org/content/10.64898/2026.12.01.770703v6.full.pdf" rel="noopener">pdf</a>    <span class="spacer"></span>
+      <details class="abstract"><summary>abstract</summary><p>Can a protein design model use its own failures to decide what to learn next? We study this question with ProtScribe, a 9B-parameter model that generates protein sequences from natural-language descriptions of desired functions. To broaden the range of functions represented in training, we build a data pipeline that produces approximately 60B tokens of synthetic supervision from 92.71 million TrEMBL sequences retained after near-duplicate removal. We then use a protein knowledge graph to identify the functional requirements the model struggles to satisfy. After an initial stage of reinforcement learning, we combine requirements that the model still fails to meet into new prompts for a second stage. After two stages, ProtScribe reaches a ProTrek validation score of 29.18, exceeding both Claude Opus 5 (25.24) and the laboratory-data reference (28.44) on the same metric. On the ProteinArena design benchmark, the supervised ProtScribe checkpoint achieves 78.11% mean InterPro recovery among sequences that pass validity filtering. This training loop provides a concrete step toward recursive self-improvement in protein design by turning the failures of one model checkpoint into training tasks for the next.</p></details>
+  </div>
+</article>
+<article class="entry" style="--cat: var(--c-struct-pred, var(--muted));">
+  <div class="entry-top">
+<span class="action action-read">read</span>    <span class="cat">Structure prediction &amp; biomolecular representation</span>
+    <span class="right">
+<span class="has-code">code</span>      <span class="score" title="Ranking score">1.79</span>
+    </span>
+  </div>
+
+  <h3><a href="https://doi.org/10.1093/bioinformatics/btag923" rel="noopener">Mechanistic Interpretability of Antibody Language Models Using SAEs.</a></h3>
+
+  <p class="byline">
+Haque R, …, Deane CM<span class="sep">·</span>    Bioinformatics (Oxford, England)<span class="sep">·</span>11 Dec
+  </p>
+
+    <p class="why">The sparse-autoencoder latent most correlated with a target antibody V-gene steers generation toward it no better than a random latent; the latent that actually works is the one picked by which amino acids its decoder favors, not by its labeled concept.</p>
+
+
+
+  <div class="links">
+<a href="https://doi.org/10.1093/bioinformatics/btag923" rel="noopener">doi</a><a href="https://github.com/oxpig/plm-sae" rel="noopener">code</a>    <span class="spacer"></span>
+      <details class="abstract"><summary>abstract</summary><p>Sparse autoencoders (SAEs) are a mechanistic interpretability technique that has been used to provide insight into learned concepts within large protein language models. Here, we employ TopK and Ordered SAEs to investigate autoregressive antibody language models, and steer their generation. We show that TopK SAEs can reveal biologically meaningful latent features, but high feature-concept correlation does not guarantee control over generation. In a systematic benchmark performing steering toward six heavy J genes using three antibody language models, the latents most predictive of a gene steered generation toward it no more often than randomly chosen baseline latents. Latents selected instead by the amino acids their decoder vectors favour in the model&#39;s output did steer all three models toward the target J gene more often than baseline latents. These findings advance the mechanistic interpretability of domain-specific protein language models and suggest that, while SAE latents suffice for mapping latent features to concepts, steering generation is better served by selecting latents for their effect on the output than for their correlation with a concept. The code is available at https://github.com/oxpig/plm-sae; an archived snapshot with datasets, SAE checkpoints, result tables and steered libraries is on Zenodo (https://doi.org/10.5281/zenodo.23769036). Supplementary data are available at Bioinformatics online.</p></details>
+  </div>
+</article>
+<article class="entry" style="--cat: var(--c-struct-pred, var(--muted));">
+  <div class="entry-top">
+<span class="action action-skim">skim</span>    <span class="cat">Structure prediction &amp; biomolecular representation</span>
+    <span class="right">
+<span class="watchlist">Correia BE</span>      <span class="score" title="Ranking score">1.76</span>
+    </span>
+  </div>
+
+  <h3><a href="https://doi.org/10.64898/2026.12.09.771118" rel="noopener">Interface mimicry enables proteome-scale interaction discovery and modeling beyond coevolution</a></h3>
+
+  <p class="byline">
+Shuhao Xiao, …, Bruno E. Correia<span class="sep">·</span>    bioRxiv (Cold Spring Harbor Laboratory)<span class="sep">·</span>11 Dec
+  </p>
+
+    <p class="why">Structurally unrelated proteins across the human interactome repeatedly reuse the same local interface geometry, and that reuse pattern alone calls host-pathogen and small-molecule-induced interactions sight-unseen.</p>
+
+
+
+  <div class="links">
+<a href="https://doi.org/10.64898/2026.12.09.771118" rel="noopener">doi</a><a href="https://www.biorxiv.org/content/biorxiv/early/2026/12/11/2026.12.09.771118.full.pdf" rel="noopener">pdf</a>    <span class="spacer"></span>
+      <details class="abstract"><summary>abstract</summary><p>Protein-protein interactions (PPIs) are governed by geometric and physicochemical complementarity at binding interfaces. Although PPI modeling has advanced significantly in recent years, it remains challenging when protein partners lack coevolutionary signals in their sequences. We reason that this limitation can be addressed by a complementary approach that leverages recurring local geometric and physicochemical patterns at the surface level. Here, we apply MaSIF-mimicry, a previously introduced framework for identifying interface mimicry, to discover PPIs at proteome-scale. Evidence from our analysis of two predicted human interactomes supports this strategy: structurally diverse proteins extensively reused related interfaces across a range of interface-backbone similarity levels. We applied this framework to uncover cross-species host-pathogen interactions and chemically induced interactions with the ubiquitin ligase cereblon. Across these cases, MaSIF-mimicry-derived binding poses provided structural priors that improved co-folding predictions and enabled prioritization of experimentally validated binders. Together, these findings establish interface similarity as a transferable source of structural information for discovering and modeling interactions beyond sequence homology and coevolution.</p></details>
   </div>
 </article>
 <article class="entry" style="--cat: var(--c-design-method, var(--muted));">
@@ -88,180 +134,71 @@ Maximilian Schuler, …, Tanja Weil<span class="sep">·</span>    Nature Nanotec
     </span>
   </div>
 
-  <h3><a href="https://arxiv.org/abs/2612.07752v1" rel="noopener">EasyNanoDuo: gradient consensus for dual-objective protein design</a></h3>
+  <h3><a href="https://arxiv.org/abs/2612.17854v1" rel="noopener">Group-wise Geometric Guidance for RFdiffusion</a></h3>
 
   <p class="byline">
-Yue Hu, …, Yingchao Liu<span class="sep">·</span>    arXiv<span class="sep">·</span>4 Dec
+Xingyuan Zhang<span class="sep">·</span>    arXiv<span class="sep">·</span>11 Dec
   </p>
 
-    <p class="why">Instead of weighting two objectives into one score that hides the weaker one, EasyNanoDuo differentiates both at the same logits and merges the masked gradients into a single update, keeping selection separate from optimization throughout.</p>
+    <p class="why">Steers a single RFdiffusion trajectory to satisfy several homologous receptors at once by taking a smooth maximum over their aligned clash losses at inference time, no retraining, and one shared sequence meets AlphaFold3&#39;s confidence bar across every homolog in 7 of 9 tested groups.</p>
 
 
+    <p class="touches">
+      <span class="label">touches</span>
+        <a href="archive.html?q=symmetry-native%20/%20tied-ASU%20diffusion%20for%20icosahedral%20assemblies">symmetry-native / tied-ASU diffusion for icosahedral assemblies</a>    </p>
 
   <div class="links">
-<a href="https://arxiv.org/pdf/2612.07752v1" rel="noopener">pdf</a>    <span class="spacer"></span>
-      <details class="abstract"><summary>abstract</summary><p>Multi-objective optimization is central to protein design. A binder may need to spare the wild-type form of a mutated target, recognize both the human and the mouse form of its target, distinguish a phosphorylated peptide from its unmodified form, bind one receptor conformation but not another, or combine binding with agonism or antagonism. Random sampling followed by filtering spends most of its budget far from such compromises, and a single weighted score hides the weaker objective. Here we present EasyNanoDuo, which extends our sequence-design engine EasyNano to two objectives by gradient consensus. One sequence variable is optimized; each objective is differentiated at the same logits, and the masked gradients are merged into one update. Selection is kept separate from optimization through an explicit acceptance rule. We explored design tasks from six protein-design competitions and report one case in detail and two others briefly. For KRAS G12D it produced candidates with predicted mutation selectivity: 2 of 24 candidates were accepted, and both kept a high score on the G12D peptide-MHC complex and a low score on the wild-type complex across three prediction seeds. Five-sample means from a separate AlphaFold 3 web-server evaluation reproduced this separation. In two other tasks a single objective was sufficient: designs made for the active receptor state alone gave 36 active-like candidates, 32 of which also passed an interface check, and designs made for a phosphorylated peptide alone scored 0.776 against 0.304 on its unmodified form.</p></details>
+<a href="https://arxiv.org/pdf/2612.17854v1" rel="noopener">pdf</a>    <span class="spacer"></span>
+      <details class="abstract"><summary>abstract</summary><p>A binder designed for one receptor can clash with a close homolog. We introduce group-wise geometric guidance, an inference-time method that lets several receptors steer a single RFdiffusion trajectory without retraining. One parent receptor conditions the network, and a smooth maximum over aligned receptors directs backbone updates toward the least compatible surfaces. Adding a receptor requires no additional denoiser call. In a shifted-target control, the smooth maximum lowered auxiliary loss in all four matched seeds, compared with one of four for averaging. In a matched run with BIN1, BIN2 and BIN3, worst auxiliary loss fell by 26.1% while parent loss rose by 0.18621. We then evaluated one shared sequence in each of nine groups of BAR-domain homologs. AlphaFold3 predictions met all three confidence criteria for 34 of 37 target states (91.9%). In seven groups, a single sequence met the criteria across every homolog tested.</p></details>
   </div>
 </article>
 <article class="entry" style="--cat: var(--c-function-design, var(--muted));">
   <div class="entry-top">
-<span class="action action-read">read</span>    <span class="cat">Functional design: binders, therapeutics, sensors</span>
+<span class="action action-skim">skim</span>    <span class="cat">Functional design: binders, therapeutics, sensors</span>
     <span class="right">
-<span class="has-code">code</span>      <span class="score" title="Ranking score">1.70</span>
+<span class="has-code">code</span>      <span class="score" title="Ranking score">1.71</span>
     </span>
   </div>
 
-  <h3><a href="https://doi.org/10.64898/2026.12.01.770605" rel="noopener">Data scaling consistently improves zero-shot prediction of antibody variant effects</a></h3>
+  <h3><a href="https://doi.org/10.1093/bioadv/vbag369" rel="noopener">A PLUM Job: Peptide modeLs for Understanding and engineering antiMicrobial therapeutics</a></h3>
 
   <p class="byline">
-Noble, D., …, Murakowska, N.<span class="sep">·</span>    bioRxiv<span class="sep">·</span>4 Dec
+Priyanka Banerjee, …, Oliver Eulenstein<span class="sep">·</span>    Bioinformatics Advances<span class="sep">·</span>11 Dec
   </p>
 
-    <p class="why">107,675 measured scFv-antigen variant affinities show every parental antibody tested is one substitution from a 2-fold-stronger binder, and a lightweight regressor trained on this data scales log-linearly with training systems at ~0.02 Spearman rho per doubling.</p>
+    <p class="why">Splits the antimicrobial-peptide latent space into separate function, length, and residual-context axes, so each can be dialed independently instead of hoping one entangled latent carries all three at once.</p>
 
 
 
   <div class="links">
-<a href="https://doi.org/10.64898/2026.12.01.770605" rel="noopener">doi</a><a href="https://www.biorxiv.org/content/10.64898/2026.12.01.770605v1.full.pdf" rel="noopener">pdf</a><a href="https://huggingface.co/datasets/aalphabio" rel="noopener">code</a>    <span class="spacer"></span>
-      <details class="abstract"><summary>abstract</summary><p>Generative models can design antibodies de novo, but initial designs typically bind weakly and require downstream optimization to produce drug-like molecules with high affinity. Predicting how substitutions change affinity for a given antibody-antigen system would enable this refinement in silico with a single round of validation. Here we use AlphaSeq to measure local affinity landscapes for 111 scFv-antigen complexes spanning 67 antigens, quantifying 107,675 single-amino-acid variant affinities and finding that each parental antibody tested is a single substitution away from a binder at least 2-fold stronger. We use these data to benchmark a panel of unsupervised models and to train affinity regressors evaluated on unrelated systems held out from training. LASSI, a lightweight regressor trained on these data, outperforms all unsupervised methods, and its performance scales log-linearly with the number of training systems, at approximately 0.02 Spearman rho; per doubling. Measuring local affinity landscapes at scale is therefore a direct route to better zero-shot models, and a step toward in silico refinement of de novo designed antibodies. We release ten of these landscapes as an open dataset for the community at https://huggingface.co/datasets/aalphabio/local-affinity-landscapes.</p></details>
-  </div>
-</article>
-<article class="entry" style="--cat: var(--c-struct-pred, var(--muted));">
-  <div class="entry-top">
-<span class="action action-read">read</span>    <span class="cat">Structure prediction &amp; biomolecular representation</span>
-    <span class="right">
-      <span class="score" title="Ranking score">1.67</span>
-    </span>
-  </div>
-
-  <h3><a href="https://doi.org/10.1101/2023.11.22.568372" rel="noopener">Overcoming Limitation of AlphaFold2 by Deep-mutational Scanning and DHFR-reconstitution Selection of Foldable Protein Sequences</a></h3>
-
-  <p class="byline">
-Tang, J., …, Zhou, Y.<span class="sep">·</span>    bioRxiv<span class="sep">·</span>5 Dec
-  </p>
-
-    <p class="why">Error-prone mutagenesis plus DHFR-reconstitution selection for foldability generates lab-made &#39;artificial MSAs&#39; that feed AlphaFold2 and beat natural MSAs precisely on the orphan, homolog-poor targets where evolution never gave it one.</p>
-
-
-
-  <div class="links">
-<a href="https://doi.org/10.1101/2023.11.22.568372" rel="noopener">doi</a><a href="https://www.biorxiv.org/content/10.1101/2023.11.22.568372v3.full.pdf" rel="noopener">pdf</a>    <span class="spacer"></span>
-      <details class="abstract"><summary>abstract</summary><p>AlphaFold2&#39;s accuracy depends on evolutionary signals from natural homologs, leaving orphan, species-specific, antibody and other proteins--an estimated thousands in the human proteome alone--without reliable predictions. We introduce Sibs-Seq, which couples error-prone mutagenesis with DHFR-reconstitution selection and high-throughput sequencing to generate artificial MSAs (aMSAs) of foldable variants that feed directly into AlphaFold2. Although aMSAs differ from the wild type and from one another by only a few mutations, they match natural MSAs in structure-prediction accuracy for easy targets with high-quality nMSAs and exceed them for hard targets that nMSAs cannot predict accurately. These results, including those for a two-domain protein and two complex structures, show that laboratory-generated, foldability-selected sequence variation can substitute for natural evolution, recasting MSA depth as a cost-effective, time-efficient and experimentally addressable variable--and democratizing high-resolution structural inference for cytosol-foldable proteins and their complexes that AlphaFold cannot currently handle.</p></details>
-  </div>
-</article>
-<article class="entry" style="--cat: var(--c-design-method, var(--muted));">
-  <div class="entry-top">
-<span class="action action-read">read</span>    <span class="cat">De novo design methodology</span>
-    <span class="right">
-      <span class="score" title="Ranking score">1.64</span>
-    </span>
-  </div>
-
-  <h3><a href="https://doi.org/10.64898/2026.12.02.770881" rel="noopener">Rational Design and Machine Learning-Guided Engineering of a Hypercompact, PAM-Independent TIGR-Tas For Versatile Genome Engineering and Gene Regulation</a></h3>
-
-  <p class="byline">
-Nguyen, L. T., …, Myhrvold, C.<span class="sep">·</span>    bioRxiv<span class="sep">·</span>5 Dec
-  </p>
-
-    <p class="why">A 331-residue, PAM-independent TIGR-Tas system gets structure-guided design plus ML-assisted evolution to more than double indel and transcriptional-activation efficiency, packing CRISPR-class editing and gene regulation into one hypercompact protein-RNA pair.</p>
-
-
-
-  <div class="links">
-<a href="https://doi.org/10.64898/2026.12.02.770881" rel="noopener">doi</a><a href="https://www.biorxiv.org/content/10.64898/2026.12.02.770881v1.full.pdf" rel="noopener">pdf</a>    <span class="spacer"></span>
-      <details class="abstract"><summary>abstract</summary><p>Programmable genome engineering remains constrained by targeting restrictions, delivery constraints, and limited functional versatility. To overcome these constraints, we engineered TIGR-ParTasR, a PAM-independent DNA-targeting system consisting of a 331-amino-acid protein and a 36-nucleotide guide RNA, into a multifunctional platform for genome editing and transcriptional control. Integrating structure-guided design with machine learning-assisted evolution, we developed engineered TasR (eTasR), engineered TIGR-mediated transcriptional interference (eTIGRi), and engineered TIGR-mediated transcriptional activation (eTIGRa), with over twofold average improvements in indel frequency and transcriptional activation for eTasR and eTIGRa, respectively, alongside enhanced transcriptional repression with eTIGRi. High-throughput screening of ~12,000 guide-target pairs identified position-specific nucleotide preferences and combinatorial sequence interactions associated with TIGR-ParTasR indel efficiency. Biochemical characterization demonstrated improved DNA binding and cleavage kinetics, while the compact architecture enables adeno-associated viral (AAV) delivery and robust transcriptional regulation in mammalian cells. Together, these advances establish TIGR-ParTasR as a highly versatile and therapeutically relevant platform that expands the targeting landscape and functional capabilities of programmable genome engineering.</p></details>
-  </div>
-</article>
-<article class="entry" style="--cat: var(--c-function-design, var(--muted));">
-  <div class="entry-top">
-<span class="action action-read">read</span>    <span class="cat">Functional design: binders, therapeutics, sensors</span>
-    <span class="right">
-      <span class="score" title="Ranking score">1.60</span>
-    </span>
-  </div>
-
-  <h3><a href="https://doi.org/10.1038/s41565-026-02336-5" rel="noopener">Programmable extension of β-barrel nanopores enhances analyte retention and resolution</a></h3>
-
-  <p class="byline">
-Hanxiao He, …, Yujia Qing<span class="sep">·</span>    Nature Nanotechnology<span class="sep">·</span>4 Dec
-  </p>
-
-    <p class="why">Inserting rationally designed peptide repeats into alpha-hemolysin&#39;s extramembrane domain stretches the barrel to 14 nm, and a ~9 nm extension alone slows cyclodextrin dwell time 70-fold, turning pore length into a tunable resolution knob.</p>
-
-
-
-  <div class="links">
-<a href="https://doi.org/10.1038/s41565-026-02336-5" rel="noopener">doi</a><a href="https://www.nature.com/articles/s41565-026-02336-5.pdf" rel="noopener">pdf</a>    <span class="spacer"></span>
-      <details class="abstract"><summary>abstract</summary><p>β-Barrel nanopores underpin single-molecule sensing, yet functional advantages of their length remain largely unexplored. Here we systematically extend the 14-stranded, 5.2-nm β-barrel of staphylococcal α-haemolysin by inserting rationally designed peptide repeats into the extramembrane domain. The elongated variants assemble into extended β-barrel nanopores with estimated barrel lengths of up to 14.2 nm. Structural and functional integrity is confirmed by measurements of single-channel conductance, alternating side-chain orientation, analyte binding and electron microscopy. Barrel extension markedly increases the dwell times of non-translocating analytes, thereby resolving previously indistinguishable analytes. For example, the β-cyclodextrin dwell time increases by ~70-fold with a ~9-nm extension, and event durations for peptides of various lengths increase by up to ~4,000-fold with a ~3-nm extension, thereby enabling detection of peptide modifications. These findings establish nanopore length as a powerful and orthogonal design parameter for controlling molecular transport and interactions. Programmable β-barrel elongation therefore expands the nanopore engineering toolbox for high-resolution sensing, sequencing and synthetic biology applications.</p></details>
+<a href="https://doi.org/10.1093/bioadv/vbag369" rel="noopener">doi</a><a href="https://academic.oup.com/bioinformaticsadvances/advance-article-pdf/doi/10.1093/bioadv/vbag369/74821204/vbag369.pdf" rel="noopener">pdf</a><a href="https://github.com/priyamayur/PLUM" rel="noopener">code</a>    <span class="spacer"></span>
+      <details class="abstract"><summary>abstract</summary><p>Motivation Antibiotic-resistant infections in humans and animals are rising, creating an urgent need for new antimicrobial strategies. This challenge extends from human health to food production, where foodborne pathogens cause substantial animal and human illness annually. Antimicrobial peptides (AMPs) are promising alternatives because of their broad activity and potentially lower resistance risk. However, rational AMP design remains challenging, particularly when generating targeted peptides with desired function and length for downstream experimental testing. Results We introduce Peptide modeLs for Understanding and engineering antiMicrobial therapeutics (PLUM), a structured conditional variational autoencoder for controlled AMP generation. PLUM organizes the latent space into components associated with function, length, and residual sequence context, enabling de novo and prototype-guided generation across the 5–35 amino acid range. In de novo generation, PLUM achieved the highest classifier-confirmed yields for both AMP and non-AMP targets. PLUM-generated AMPs were also substantially distinct from the training set and exhibited broad internal sequence diversity. They further showed favorable predicted safety, stability, and potency profiles, including low toxicity, the lowest median instability index among the evaluated models, and a large number of candidates predicted to have high antibacterial potency. In prototype-guided generation, PLUM yielded more AMP-classified variants than HydrAMP while also supporting non-AMP-targeted generation from existing prototypes. Together, these results support PLUM as a scalable framework for function- and length-controlled AMP design. Availability https://github.com/priyamayur/PLUM</p></details>
   </div>
 </article>
 <article class="entry" style="--cat: var(--c-assembly, var(--muted));">
   <div class="entry-top">
 <span class="action action-read">read</span>    <span class="cat">Self-assembly &amp; nanomaterials</span>
     <span class="right">
-      <span class="score" title="Ranking score">1.58</span>
-    </span>
-  </div>
-
-  <h3><a href="https://doi.org/10.1021/jacs.6c11973" rel="noopener">Entropy-Regulated Supramolecular Polymerization from Multiarmed Peptide Amphiphiles Featuring Gradient Architectures.</a></h3>
-
-  <p class="byline">
-Yang T, …, Cui H<span class="sep">·</span>    Journal of the American Chemical Society<span class="sep">·</span>4 Dec
-  </p>
-
-    <p class="why">Swapping single-arm peptide amphiphiles for multiarmed, gradient-architecture ones turns filament termination from an afterthought into an entropic steric penalty you can dial, capping length without touching the enthalpic driving force.</p>
-
-
-
-  <div class="links">
-<a href="https://doi.org/10.1021/jacs.6c11973" rel="noopener">doi</a>    <span class="spacer"></span>
-      <details class="abstract"><summary>abstract</summary><p>The capability to deliberately regulate filament length and superstructure is a fundamental goal in the noncovalent synthesis of supramolecular polymers; however, the enthalpically dominated supramolecular polymerizations often yield dispersed filaments with living chain ends and unlimited lengths. Here, we report an entropically regulated supramolecular system in which the gradient-like monomer architecture imposes steric effects to govern the termination mechanisms during polymerization and modulate interfilament bundling propensity, yielding filamentous assemblies with distinct lengths and superstructures. Specifically, we replaced conventional peptide amphiphiles with multiarmed analogues featuring a bulky, branched hydrophobic domain and a gradient-like spatial arrangement of oligo(ethylene glycol) (OEG)-modified side chains within the hydrophilic domain. Such a strategy provides a direct handle to tune the entropic penalty for monomers to join an assembled structure from the chain ends and the filament surfaces, leading to the formation of self-limited filaments (∼670 nm or ∼300 nm in length), bundled/twisted filaments (∼30 nm or &gt;500 nm in width), and dispersed long filaments, all using the same building block chemistry and requiring a simple one-pot assembly protocol. Through tight integration between experiments and simulations, we showed that geometric interplay between the bulky hydrophobic domains and the directions of peptide side chain gradient dictates the supramolecular packing frustration and the steric hindrance related to monomer addition and interfilament interaction. Our works showcase an effective monomer design approach for constructing supramolecular polymers with distinct morphology and superstructure via a simple, unified monomer design principle without altering the chemical composition.</p></details>
-  </div>
-</article>
-<article class="entry" style="--cat: var(--c-struct-pred, var(--muted));">
-  <div class="entry-top">
-<span class="action action-read">read</span>    <span class="cat">Structure prediction &amp; biomolecular representation</span>
-    <span class="right">
       <span class="score" title="Ranking score">1.50</span>
     </span>
   </div>
 
-  <h3><a href="https://doi.org/10.64898/2026.12.03.770953" rel="noopener">Target-cached co-folding and diffusion compression for accelerated large-scale virtual screening</a></h3>
+  <h3><a href="https://arxiv.org/abs/2612.18520v1" rel="noopener">Robust kagome superlattice self-assembly via geometric selection</a></h3>
 
   <p class="byline">
-Wen, K., …, Ma, D.<span class="sep">·</span>    bioRxiv<span class="sep">·</span>4 Dec
+Ruijian Zhu, Yanting Wang<span class="sep">·</span>    arXiv<span class="sep">·</span>11 Dec
   </p>
 
-    <p class="why">Since a receptor&#39;s Pairformer representation stays the same across millions of candidate ligands, caching it and only recomputing the terminal layers gets Boltz-2-level co-folding accuracy at a 9.8x speedup across 355 million compounds.</p>
+    <p class="why">A simple geometric rule on monomer shape, irrespective of convexity or symmetry, locks in a kagome-compatible local motif that reliably propagates into lattice-scale order, with pore size set by local coordination rather than monomer size.</p>
 
 
-
-  <div class="links">
-<a href="https://doi.org/10.64898/2026.12.03.770953" rel="noopener">doi</a><a href="https://www.biorxiv.org/content/10.64898/2026.12.03.770953v1.full.pdf" rel="noopener">pdf</a>    <span class="spacer"></span>
-      <details class="abstract"><summary>abstract</summary><p>All-atom co-folding models accurately predict protein-ligand structures; in particular, Boltz-2 combines structural modeling with quantitative binding affinity prediction, showing strong potential for structure-based drug discovery. However, recomputing deep Pairformer layers and multi-step diffusion for each candidate prevents screening large chemical libraries. In virtual screening, early Pairformer computation is largely redundant because receptor inputs remain constant across millions of ligands. Here, we present a training-free target-caching framework, TaiFoldHT, which reuses cached receptor representations in early layers while keeping terminal layers unfrozen to preserve induced-fit co-folding accuracy. Extending this design, TaiFoldHT-VS skips diffusion during affinity scoring to match uncached Boltz-2 across benchmarks at 9.8-fold speedup, while TaiFold-vinaHT handles large receptors under low memory. Deployed across 18 targets against 355 million ZINC22 compounds each, this framework bridges all-atom modeling and large-scale drug discovery.</p></details>
-  </div>
-</article>
-<article class="entry" style="--cat: var(--c-ml-method, var(--muted));">
-  <div class="entry-top">
-<span class="action action-skim">skim</span>    <span class="cat">ML methodology (transferable)</span>
-    <span class="right">
-<span class="has-code">code</span>      <span class="score" title="Ranking score">1.50</span>
-    </span>
-  </div>
-
-  <h3><a href="https://arxiv.org/abs/2612.07616v1" rel="noopener">HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier</a></h3>
-
-  <p class="byline">
-Zihan Wang<span class="sep">·</span>    arXiv<span class="sep">·</span>4 Dec
-  </p>
-
-    <p class="why">HyFF&#39;s Pro models hit 4.57 meV/angstrom force error at 15x the speed of DPA4-Pro and still run a 100 ns simulation of a 58,560-atom membrane protein, pushing the force-field speed-accuracy frontier rather than trading one for the other.</p>
-
-
+    <p class="touches">
+      <span class="label">touches</span>
+        <a href="archive.html?q=oracles%20predicting%20whether%20a%20designed%20subunit%20assembles%2C%20without%20experimental%20positives">oracles predicting whether a designed subunit assembles, without experimental positives</a>    </p>
 
   <div class="links">
-<a href="https://arxiv.org/pdf/2612.07616v1" rel="noopener">pdf</a><a href="https://github.com/Tencent-Hunyuan/Hyra-results" rel="noopener">code</a>    <span class="spacer"></span>
-      <details class="abstract"><summary>abstract</summary><p>HyFF is a family of atomic foundation models for molecular and materials simulations, developed and trained using the Hyra 2.0 research agent. HyFF V1.5 adds sub-millisecond Flash models and 24.4-million-parameter Pro models for molecules and inorganic materials. Flash uses Cartesian equivariant blocks with block-specific cutoffs. Pro uses narrow edge messages and spherical-grid updates. On the full OMol25 validation set of 2,762,021 structures and a 2,586-atom molecular dynamics benchmark on one NVIDIA H20, HyFF models form the force and energy speed-accuracy Pareto frontiers among 23 evaluated models. Mol-Pro-V1.5 achieves force and energy mean absolute errors of 4.57 meV/angstrom and 0.357 meV/atom at 15 times the speed of DPA4-Pro. As of 3 December 2026, Mat-Pro-V1.5 ranks first overall on Matbench Discovery with a combined performance score of 0.938, and Mat-Flash-V1.5 has the shortest DynaMat runtime. HyFF also runs a 100 ns simulation of a 58,560-atom membrane protein system and follows bond rearrangement in an enzyme. Code and model weights are available at https://github.com/Tencent-Hunyuan/Hyra-results/tree/main/AI4Science/hyff.</p></details>
+<a href="https://arxiv.org/pdf/2612.18520v1" rel="noopener">pdf</a>    <span class="spacer"></span>
+      <details class="abstract"><summary>abstract</summary><p>The kagome superlattice is an important open architecture in condensed-matter physics and materials science, supporting unusual electronic, optical and mechanical properties across diverse systems. Nevertheless, self-assembling this structure from simple building blocks remains a longstanding challenge because conventional routes face narrow design tolerances, kinetic trapping, and competing dense-packing phases. Here we introduce a geometric selection scheme for monomer design that bypasses these limitations: a set of simple geometric conditions selects a kagome-compatible local motif and propagates this energetically preferred coordination into lattice-scale order. Molecular dynamics simulations of ball-stick polygons validate the scheme by showing that diverse types of monomers obeying this scheme, irrespective of convexity or symmetry, robustly crystallize into kagome superlattices over broad thermal parameter ranges. Moreover, the pore size and shape of the kagome superlattice are independently tunable through monomer geometry, and assembly across all successful designs proceeds without competing intermediates and thus avoids trapping into metastable states. We further propose experimentally plausible implementations spanning more than three orders of magnitude in length, from molecular crystals to patchy colloids. The geometric selection principle may also extend to other complex structures with uniform local environments, potentially facilitating the experimental realization of functional materials.</p></details>
   </div>
 </article>
 <article class="entry" style="--cat: var(--c-ml-method, var(--muted));">
@@ -272,22 +209,91 @@ Zihan Wang<span class="sep">·</span>    arXiv<span class="sep">·</span>4 Dec
     </span>
   </div>
 
-  <h3><a href="https://arxiv.org/abs/2612.07252v1" rel="noopener">Likelihood Is Not Sample Quality: Correcting Generative Model Scores for Local Entropy across Text, Images, and Proteins</a></h3>
+  <h3><a href="https://arxiv.org/abs/2612.18959v1" rel="noopener">Stein-Bregman Transport: A Unified Theory of Diffusion, Inductive Moment Matching and Drifting</a></h3>
 
   <p class="byline">
-Francesco Calvanese, …, Francesco Zamponi<span class="sep">·</span>    arXiv<span class="sep">·</span>4 Dec
+Rui Wang<span class="sep">·</span>    arXiv<span class="sep">·</span>11 Dec
   </p>
 
-    <p class="why">Raw likelihood confuses sample quality with how many other plausible states crowd the same probability mass, so the authors correct it into a local free energy and show, across energy-based, autoregressive and diffusion models on proteins too, that likelihood-ranking systematically prefers low-entropy regions over actually better samples.</p>
+    <p class="why">Shows diffusion, inductive moment matching, and one-step drifting models are the same transport family at different settings of two dials, step count and a density-power exponent, and that noise injection rather than raw-sample evaluation is what keeps the gradient flow exact at every setting.</p>
+
+
+
+  <div class="links">
+<a href="https://arxiv.org/pdf/2612.18959v1" rel="noopener">pdf</a>    <span class="spacer"></span>
+      <details class="abstract"><summary>abstract</summary><p>Diffusion models, inductive moment matching (IMM), and drifting models train generators that take many steps, a few steps, or one step. We formulate a Stein-Bregman transport family with three coordinates: the inductive horizon $γ$, the density-power exponent $α\in[0,1]$ spanning maximum mean discrepancy ($α=0$) to smoothed Kullback-Leibler divergence ($α=1$), and the field evaluation law. Forward and reverse Stein identities show that raw-sample evaluation folds an order-$k^\ast$ hidden mismatch into a degree-at-most-one field of size $σ^{-2\lfloor k^\ast/2\rfloor}$, whereas noise injection yields exact Wasserstein gradient flows for every $α$. Exact Gaussian and asymptotic Laplacian weight-collapse laws impose a $d^{-\lfloor k^\ast/2\rfloor}$ fixed-state local-SNR barrier across exponents, horizons, subspaces, and multi-step averages, while aligned encoders can reduce this order via Hermite projection. The squared Wasserstein error $W_2^2$ of coupled regression scales between $γ^4$ and $γ^2$, and restart sampling stabilizes errors when step gains contract. These results motivate Wiener Bregman-Stein (WBS) transport. Matched neural benchmarks across all five paradigms (2D, high-dimensional hidden structure, and $16\times16$ digits) verify horizon, encoder-collapse, and restart predictions. On CIFAR-10, the calibrated feature-space update reaches one-step FID 18.3 at $α=1$, compared with 28.9 for legacy drifting in a separate campaign; a matched control shows a precision-recall trade-off when the exponent is lowered to $α=0.5$.</p></details>
+  </div>
+</article>
+<article class="entry" style="--cat: var(--c-ml-method, var(--muted));">
+  <div class="entry-top">
+<span class="action action-read">read</span>    <span class="cat">ML methodology (transferable)</span>
+    <span class="right">
+      <span class="score" title="Ranking score">1.45</span>
+    </span>
+  </div>
+
+  <h3><a href="https://doi.org/10.64898/2026.12.11.773280" rel="noopener">Steering protein language models at single-residue resolution accelerates low-N protein engineering</a></h3>
+
+  <p class="byline">
+Feller, A. L., …, Wilke, C. O.<span class="sep">·</span>    bioRxiv<span class="sep">·</span>12 Dec
+  </p>
+
+    <p class="why">Replaces mean-pooled regression with a per-residue, dynamic-margin ranking objective for steering protein language models, pushing top-1% hit enrichment in low-data directed-evolution campaigns from EVOLVEpro&#39;s 3.2-fold to 4.6-fold alone and 5.5-fold when ensembled.</p>
 
 
     <p class="touches">
       <span class="label">touches</span>
-        <a href="archive.html?q=oracles%20predicting%20whether%20a%20designed%20subunit%20assembles%2C%20without%20experimental%20positives">oracles predicting whether a designed subunit assembles, without experimental positives</a>    </p>
+        <a href="archive.html?q=negative-example%20construction%20for%20design-quality%20regression">negative-example construction for design-quality regression</a>    </p>
 
   <div class="links">
-<a href="https://arxiv.org/pdf/2612.07252v1" rel="noopener">pdf</a>    <span class="spacer"></span>
-      <details class="abstract"><summary>abstract</summary><p>Generative-model likelihood is often implicitly interpreted as a global measure of sample quality. Yet, a puzzling observation is that equally valid samples from different regions of a data distribution often have systematically different likelihoods, breaking the correspondence between likelihood and quality. We show that this is generally expected whenever data-space regions carrying comparable probability mass have different accessible volumes. Raw likelihood therefore conflates sample quality with local multiplicity of plausible states. Framing this phenomenon in a statistical physics perspective, we propose an entropy-corrected likelihood score, which is naturally interpretable as a local, pointwise free-energy. We show that this score improves the selection of high-quality samples, in energy-based, autoregressive, and diffusion models, across images, text and protein datasets, whereas likelihood-based ranking prefers samples in low-entropy regions, regardless of their quality. In all cases, valid samples fall along an approximately linear energy-entropy band. Our work thus provides a simple, broadly applicable and interpretable approach to the difference between sample quality and likelihood in generative models.</p></details>
+<a href="https://doi.org/10.64898/2026.12.11.773280" rel="noopener">doi</a><a href="https://www.biorxiv.org/content/10.64898/2026.12.11.773280v1.full.pdf" rel="noopener">pdf</a>    <span class="spacer"></span>
+      <details class="abstract"><summary>abstract</summary><p>The central challenge in protein engineering is navigating the immense space of possible amino acid sequences to identify rare, function-improving variants. While deep learning has accelerated this search, adapting foundation models to predict beneficial mutations for specific engineering campaigns remains difficult, as models tend to either overfit to existing data or average out site-specific information when regressing against mean-pooled sequence representations. Here, we avoid both failure modes via a novel, regularized dynamic-margin ranking objective that is particularly effective under data-sparse conditions. Our method, named SMITEpro, achieves up to 4.6-fold top-1% enrichment across 106 deep mutational scanning assays, outperforming the prior state-of-the-art sequence-level regression model, EVOLVEpro (3.2-fold). Ensembling SMITEpro with EVOLVEpro further improves discovery of top mutants with a 5.5-fold enrichment. In a prospective experimental campaign, we use this method to engineer a natural catalyst, HpaB, for increased L-DOPA production, evaluating 119 novel amino acid substitutions across six progressively mutated backgrounds. Experimental validation shows a 23.5% hit rate, where several novel mutations match or exceed previously measured variants, ultimately achieving a 42.5-fold improvement over wild-type. A post-hoc analysis suggests that experimental failure is often due to loss of thermodynamic stability, which, when considered, elevated the hit rate to 40.0%. In summary, we believe that the combination of SMITEpro, EVOLVEpro, and stability filtering sets a new standard for protein engineering under data-sparse conditions.</p></details>
+  </div>
+</article>
+<article class="entry" style="--cat: var(--c-assembly, var(--muted));">
+  <div class="entry-top">
+<span class="action action-read">read</span>    <span class="cat">Self-assembly &amp; nanomaterials</span>
+    <span class="right">
+      <span class="score" title="Ranking score">1.36</span>
+    </span>
+  </div>
+
+  <h3><a href="https://doi.org/10.64898/2026.12.10.772934" rel="noopener">Inferring effective interactions from multicomponent phase coexistence</a></h3>
+
+  <p class="byline">
+Athreya, A., …, Zhang, B.<span class="sep">·</span>    bioRxiv<span class="sep">·</span>12 Dec
+  </p>
+
+    <p class="why">A rank-one approximation to the Flory-Huggins interaction matrix turns measured phase-coexistence compositions directly into pairwise contact energies, recovering nucleosome interaction strengths that track histone marks from condense-seq data alone.</p>
+
+
+
+  <div class="links">
+<a href="https://doi.org/10.64898/2026.12.10.772934" rel="noopener">doi</a><a href="https://www.biorxiv.org/content/10.64898/2026.12.10.772934v1.full.pdf" rel="noopener">pdf</a>    <span class="spacer"></span>
+      <details class="abstract"><summary>abstract</summary><p>Connecting the molecular composition of biomolecular condensates to the interactions among their components is a central challenge in understanding phase separation. Inferring effective interactions directly from measured phase-coexistence compositions offers a promising route to establishing this connection. Here we develop an analytical framework based on Flory--Huggins solution theory and a rank-one approximation of the interaction matrix. This approximation yields an explicit relationship between coexistence compositions and effective pairwise contact energies. Molecular dynamics simulations support the approach by reproducing relative phase compositions and partitioning tendencies across mixtures containing up to 100 component types. Applying the framework to experimental condense-seq data yields nucleosome interaction energies that closely track histone-modification patterns, with associations that depend on cell type and condensing agent. These results support the physical interpretation of the inferred energies as effective interactions reflecting the biochemical properties of native nucleosomes under the measurement conditions. As high-throughput measurements of multicomponent phase coexistence become increasingly available, this framework could provide a practical route to interpreting condensate composition and constructing experimentally informed models of complex biomolecular mixtures.</p></details>
+  </div>
+</article>
+<article class="entry" style="--cat: var(--c-immunogen, var(--muted));">
+  <div class="entry-top">
+    <span class="cat">Immunogen engineering &amp; vaccines</span>
+    <span class="right">
+      <span class="score" title="Ranking score">1.36</span>
+    </span>
+  </div>
+
+  <h3><a href="https://doi.org/10.64898/2026.12.09.772662" rel="noopener">Epistasis generates antigen-specific tradeoffs and reshapes accessible maturation paths in HIV-1 bnAbs</a></h3>
+
+  <p class="byline">
+Patel, J. R., …, Ascensao, J. A.<span class="sep">·</span>    bioRxiv<span class="sep">·</span>11 Dec
+  </p>
+
+    <p class="why lexical">combinatorial affinity landscapes reveal epistatic tradeoffs in HIV bnAb maturation</p>
+
+
+
+  <div class="links">
+<a href="https://doi.org/10.64898/2026.12.09.772662" rel="noopener">doi</a><a href="https://www.biorxiv.org/content/10.64898/2026.12.09.772662v1.full.pdf" rel="noopener">pdf</a>    <span class="spacer"></span>
+      <details class="abstract"><summary>abstract</summary><p>Eliciting broadly neutralizing antibodies (bnAbs) against HIV-1 requires guiding antibody lineages through somatic mutations that improve recognition of diverse viral variants. However, how interactions among mutations constrain affinity maturation and shape responses to different antigens remains poorly understood. Here we construct combinatorial binding-affinity landscapes for nine HIV-1 CD4-binding-site bnAbs, measuring the binding affinities of ~8,000 bnAb variants to two HIV Env variants. We find that the architecture of these landscapes varies substantially among antibodies, including among those that share a germline V gene and parallel somatic mutations. For example, in the VH1-46 antibodies CH235.12 and 1NC9, the CDRH2 substitutions S56R and T57P reshape the relationship between binding to two divergent antigens: in CH235.12, a S56R-dependent and antigen-specific tradeoff emerges only as other mature residues accumulate, whereas in 1NC9 the corresponding cost can be compensated by T57P and other CDRH2 substitutions. Simulating affinity maturation on these landscapes, we find that even epistatic interactions explaining little of the overall affinity variance can nonetheless substantially alter the accessible maturation trajectories, since maturation samples only a small, selection-biased region of sequence space. Our results indicate that antigen-specific tradeoffs can be properties of combinations of mutations rather than of individual substitutions, and that closely related bnAbs may require different elicitation strategies.</p></details>
   </div>
 </article>
   </div>
@@ -308,37 +314,34 @@ Francesco Calvanese, …, Francesco Zamponi<span class="sep">·</span>    arXiv<
     </span>
   </div>
 
-  <h3><a href="https://arxiv.org/abs/2612.06944v1" rel="noopener">Multifaceted Effects of Active Turbulence on the Clustering of Attractive Particles</a></h3>
+  <h3><a href="https://doi.org/10.26434/chemrxiv.15013810/v1" rel="noopener">Faceted micelles with near-atomic precision in water</a></h3>
 
   <p class="byline">
-Junteng Li, Zhihong You<span class="sep">·</span>    arXiv<span class="sep">·</span>4 Dec
+Shixing Lei, …, Jia Tian<span class="sep">·</span>    ChemRxiv<span class="sep">·</span>11 Dec
   </p>
 
-    <p class="why">Attractive colloidal particles advected by active turbulence settle into one of three distinct steady states (arrested gel, macroscopic cluster, dynamic finite-cluster) depending only on a dimensionless tearing number balancing cohesion against flow-induced tearing, not on thermodynamic favorability of the attraction itself.</p>
+    <p class="why">Faceted micelles shows that organic amphiphiles, normally dynamic and polydisperse in solution, can be forced into discrete, near-atomically precise faceted lattices by a &#39;self-constrained assembly&#39; strategy, with cryo-EM resolving the kinetic pathway and showing how small subunit modifications switch which single discrete morphology is selected out of several possible ones.</p>
 
-    <p class="connection">The reader&#39;s assembly-success oracles score designed subunits mainly by thermodynamic stability, which cannot explain why a stable subunit still stalls in an off-pathway oligomer; this paper&#39;s tearing number is a clean, measurable kinetic-competition order parameter (cohesion vs. disruptive force) that separates successful clustering from arrested, trapped states in an otherwise identical system. The same competition-ratio logic could be swept synthetically to manufacture kinetically-trapped negative examples for design-quality regression, sidestepping the lack of real experimental assembly failures.</p>
+    <p class="connection">This bears on the quasi-equivalence problem: getting one designed subunit to commit to a single assembly-slot conformation rather than populating several is exactly the discrete-state-selection problem this paper solves non-covalently, and its finding that steric self-constraint (not just binding affinity) is what collapses the ensemble suggests oracles for assembly success should score geometric constraint satisfaction, not just interface energetics. The paper&#39;s kinetic trajectories from disordered micelle to locked facet also give a concrete experimental handle for what a kinetic trap into a wrong quasi-equivalent state would look like.</p>
 
 
   <div class="links">
-<a href="https://arxiv.org/pdf/2612.06944v1" rel="noopener">pdf</a><span class="label">confidence medium</span>    <span class="spacer"></span>
-      <details class="abstract"><summary>abstract</summary><p>Active turbulence is often treated as a source of enhanced diffusion or an effective thermal bath. Here, we reveal its multifaceted effects on the aggregation of passive attractive particles using Morse particles advected by a Toner--Tu--Swift--Hohenberg turbulent flow. We identify three dynamical states---an arrested gel state, a macroscopic-cluster state, and a dynamic finite-cluster state---organized by a tearing number characterizing the competition between particle cohesion and flow-induced tearing. The evolution toward these states is governed by the spatiotemporal structure of the flow, from early cluster fusion facilitated by finite flow memory to late-stage coarsening governed by size-dependent cluster transport. Independent measurements of size-dependent cluster diffusivity quantitatively account for the smaller coarsening exponents under active turbulence than under thermal noise, precluding a single effective-temperature description. When tearing arrests macroscopic coarsening, the balance between flow-induced strain and cohesion selects a characteristic cluster size inversely proportional to the strain rate, rescaling by which approximately collapses the steady-state distributions above this scale. These findings establish active turbulence as a structured nonequilibrium drive that controls both the kinetics of aggregation and the selection of emergent structures.</p></details>
+<a href="https://doi.org/10.26434/chemrxiv.15013810/v1" rel="noopener">doi</a><span class="label">confidence medium</span>    <span class="spacer"></span>
+      <details class="abstract"><summary>abstract</summary><p>Micelles have been recognized for over a century as intrinsically dynamic and disordered aggregates in solution, making the creation of atomically precise and discrete assemblies from organic amphiphiles exceptionally challenging1–3. Here, we report a class of faceted micelles with near-atomic precision in water via a self-constrained assembly strategy. Three 3.4-Å cryo-electron microscopy structures reveal faceted micelles composed of complementary modular subunits, with spillover peripheral domains and twisted stacking motifs. This level of precision allows us to directly visualize a hexagonally ordered lattice of alkyl chains at 2.0 Å resolution within the micellar core. Furthermore, rational molecular modification enables systematic tuning of the structural constraints, producing seven additional faceted micelles with distinct morphologies at 4.0–6.4 Å resolution. Kinetic analysis uncovers a stepwise assembly pathway that reshapes the free-energy landscape into a steep funnel, driving convergence to discrete isoforms with minimal polymorphism4,5. This study challenges the longstanding paradigm of micellar disorder and opens a promising avenue toward atomically precise amphiphile assemblies in solution.</p></details>
   </div>
 </article>
 </div>
   </section>
 
-  <section class="section good-to-know" id="gtk-section" data-url="https://pdb101.rcsb.org/motm/118">
+  <section class="section good-to-know" id="gtk-section" data-url="https://improbable.com/ig/winners/#2017-note">
     <div class="section-head">
       <h2>Good to know</h2>
-      <span class="count label" id="gtk-note">Molecule of the Month #118</span>
+      <span class="count label" id="gtk-note">Ig Nobel · 2017</span>
       <button type="button" class="gtk-shuffle" id="gtk-shuffle" title="Show another pick from the archive">Shuffle ⟳</button>
     </div>
-    <article class="gtk gtk-motm" id="gtk-article">
-      <h3><a href="https://pdb101.rcsb.org/motm/118" rel="noopener">Sodium-Potassium Pump</a></h3>
-        <a href="https://pdb101.rcsb.org/motm/118" rel="noopener" class="gtk-figure">
-          <img src="https://cdn.rcsb.org/pdb101/motm/118/2zxe_composite.jpg" alt="Sodium-Potassium Pump" loading="lazy" decoding="async">
-        </a>
-<p class="gtk-blurb">Cells continually pump sodium ions out and potassium ions in, powered by ATP</p><p class="gtk-credit">RCSB PDB-101 · illustration by David S. Goodsell</p>    </article>
+    <article class="gtk gtk-ignobel" id="gtk-article">
+      <h3><a href="https://improbable.com/ig/winners/#2017-note" rel="noopener">Ig Nobel Note Prize, 2017</a></h3>
+<p class="gtk-blurb">Jiwon Han was a high school student when he wrote the paper, at Korean Minjok Leadership Academy, Gangwon-do, Republic of Korea.</p><p class="gtk-credit">Ig Nobel Prizes · Annals of Improbable Research</p>    </article>
   </section>
 
 </div>
@@ -346,334 +349,349 @@ Junteng Li, Zhihong You<span class="sep">·</span>    arXiv<span class="sep">·<
 
 <section class="section">
   <details class="backlog">
-    <summary>Backlog · 76 papers by category</summary>
+    <summary>Backlog · 79 papers by category</summary>
     <div class="backlog-cats">
-        <div class="backlog-cat" style="--cat: var(--c-function-design, var(--muted));">
-          <h4>Functional design: binders, therapeutics, sensors (10)</h4>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.11.17.767172" rel="noopener">Measuring the information budget of cross-target antibody affinity generalization: a robust cross-target wall, and why structure reaches developability but not affinity</a>
-              <span class="r">noise-corrected estimator quantifies how little antibody affinity transfers across targets</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.1371/journal.ppat.1014848" rel="noopener">Broad-spectrum neutralization of C. difficile toxin B via structure-guided engineering of receptor-decoy antibody</a>
-              <span class="r">structure-guided tri-specific receptor-decoy antibody neutralizes all 12 TcdB subtypes</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.1101/2025.11.13.688364" rel="noopener">Mining antimicrobial peptides across Earth&#39;s isolated microbiomes via an integrated computational-experimental framework</a>
-              <span class="r">active-learning ML plus microfluidic screening mines AMPs from microbiomes</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.12.02.770920" rel="noopener">Human-based and nuclease-free programmable RNA knockdown with reduced transcriptome-wide toxicity</a>
-              <span class="r">459-aa all-human CIRTS-ZFP36 module knocks down RNA without nuclease toxicity</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.1021/acssynbio.6c00660" rel="noopener">High-Sensitivity Sensor Identifies Anticancer Drugs as Off-Target Activators of Serotonin Receptor 1A.</a>
-              <span class="r">engineered HTR1A-GPA1 chimera yeast sensor reveals anticancer drugs&#39; off-target receptor activation</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.1038/s41589-026-02381-0" rel="noopener">Discovery of a VHL molecular glue degrader of GEMIN3 by picowell RNA-seq.</a>
-              <span class="r">picowell RNA-seq screen discovers VHL molecular glue degrader of GEMIN3</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.1021/jacs.6c22969" rel="noopener">Development of Catalytic Small-Molecule Extracellular Protein Degraders.</a>
-              <span class="r">monomeric ASGPR-binder small molecules catalytically degrade extracellular proteins via LYTAC</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.12.04.771415" rel="noopener">Metallo-Supramolecular Helicates and Pillarplexes as Nucleic Acid Binders with Broad Spectrum Antiviral Activities</a>
-              <span class="r">metallo-supramolecular helicates/pillarplexes bind viral RNA junctions, broad antiviral activity</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.12.01.769238" rel="noopener">Polymeric immunoglobulin receptor (pIgR)-driven transcytosis clears target antigens from systemic circulation via a bispecific antibody.</a>
-              <span class="r">bispecific antibody exploits pIgR transcytosis to clear antigen from circulation</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.1007/s12602-026-11319-w" rel="noopener">Cathelicidins as Therapeutic Alternatives against Multidrug-Resistant Acinetobacter baumannii</a>
-              <span class="r">review of cathelicidin AMP activity against multidrug-resistant A. baumannii</span>
-            </div>
-        </div>
-        <div class="backlog-cat" style="--cat: var(--c-assembly, var(--muted));">
-          <h4>Self-assembly &amp; nanomaterials (10)</h4>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.1021/acs.biomac.6c00976" rel="noopener">Tunable Protein Assembly Enables Protease-Driven Micelle-to-Coacervate Transitions</a>
-              <span class="r">engineered protease-cleavable ELP diblocks drive micelle-to-coacervate self-assembly transitions</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.1038/s41594-026-01938-w" rel="noopener">A tubulin-GEF controls microtubule dynamics.</a>
-              <span class="r">CLASP-TOG structures reveal unexpected GEF activity driving microtubule catastrophe/rescue</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.01.27.702129" rel="noopener">Autoantibody-bound extracellular MDA5 filaments on LINE RNA drive autoimmunity</a>
-              <span class="r">cryo-EM of autoantibody-bound MDA5 filaments on dsRNA drives autoimmunity</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.1002/adma.75994" rel="noopener">Alanine‐Rich 3D Printable Colloidal Hydrogels via Aqueous ROPISA</a>
-              <span class="r">ROPISA one-step self-assembly builds beta-sheet-rich polypeptide colloidal hydrogels</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.12.02.770794" rel="noopener">Structural basis for intersubunit rotation in hibernating bacterial ribosomes</a>
-              <span class="r">cryo-EM of species-specific rotation states in hibernating bacterial ribosomes</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.12.03.771082" rel="noopener">Active transport of RecA filaments enables genome-wide homology search</a>
-              <span class="r">RecN motors actively transport RecA filaments through nucleoid for homology search</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.26434/chemrxiv.15013345/v1" rel="noopener">Accessing species within the aggregation pathway enables the optimisation of anticancer efficacy for a series of supramolecular amphiphiles against bladder cancer</a>
-              <span class="r">aggregate-population selection tunes anticancer potency of self-associating amphiphiles</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.26434/chemrxiv.15013348/v1" rel="noopener">Supramolecular self-associating amphiphiles as a multifunctional therapeutic platform for bladder cancer and microbial infection †</a>
-              <span class="r">rationally tuned self-associating amphiphile platform targets bladder cancer and infection</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.1021/acsnano.6c08315" rel="noopener">Mitochondrial ATP/Redox Nanoengine Restores Cochlear Redox Homeostasis to Counteract Noise-Induced Hearing Loss via Bioenergetic Rescue.</a>
-              <span class="r">coordination-driven self-assembled ceria/selenium nanoengine restores cochlear ATP and redox balance</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.26434/chemrxiv.15013346/v1" rel="noopener">Intrinsically fluorescent amphiphiles reveal metastable intermediates in supramolecular aggregation pathways†</a>
-              <span class="r">fluorescent supra-amphiphiles report metastable intermediates along aggregation pathways</span>
-            </div>
-        </div>
         <div class="backlog-cat" style="--cat: var(--c-struct-pred, var(--muted));">
           <h4>Structure prediction &amp; biomolecular representation (10)</h4>
             <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.12.02.770713" rel="noopener">ProtFunc: A Shared Sequence-Structure Backbone for Joint and Task-Specialized Protein Function Prediction</a>
-              <span class="r">shared backbone jointly predicts active site, binding site, ligand class and EC number</span>
+              <a href="https://doi.org/10.1093/bioinformatics/btag910" rel="noopener">CyclicBoltz1, structural prediction and design model of cyclic peptides and complexes containing non-canonical amino acids using AlphaFold 3 Framework</a>
+              <span class="r">extends Boltz1/AF3 to cyclic peptides with noncanonical amino acids</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.06.07.730647" rel="noopener">Equilibrium Water Structure Encodes Dewetting Thermodynamics: Context-Aware Hydrophobicity Across Protein Conformations</a>
-              <span class="r">three water-structure descriptors predict per-residue dewetting free energy</span>
+              <a href="https://doi.org/10.64898/2026.12.10.772706" rel="noopener">Structure-based prediction of kinase signalling across evolution</a>
+              <span class="r">AlphaFold3-derived AFK predicts kinase-substrate interactions from structure, beats PSSMs</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.26434/chemrxiv.15013344/v1" rel="noopener">An Automated Pipeline for Enabling Free Energy Perturbation Without Experimental Structures</a>
-              <span class="r">grades co-folding-derived complexes by binding-affinity predictiveness, escalates to FEP</span>
+              <a href="https://doi.org/10.1093/bioinformatics/btag935" rel="noopener">RPcontact: improving RNA-protein contact prediction using language models</a>
+              <span class="r">language-model RNA-protein contact prediction without MSA or structures</span>
             </div>
             <div class="backlog-row">
-              <a href="https://arxiv.org/abs/2612.07960v1" rel="noopener">Shoal: Hundreds of docked ligands per second on a single GPU</a>
-              <span class="r">low-memory GPU docking engine reaches hundreds of poses per second</span>
+              <a href="https://doi.org/10.64898/2026.12.09.772736" rel="noopener">RNAProfile-Q: an RNA foundation model for post-transcriptional regulation</a>
+              <span class="r">query-conditioned RNA foundation model predicts binding, structure, splicing jointly</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.26434/chemrxiv.15013332/v1" rel="noopener">TABASCO-ML: Affinity Prediction Benchmark Dataset for Machine-Learning Scoring Functions</a>
-              <span class="r">automated ChEMBL/PDB workflow builds time-split affinity benchmark for ML scoring functions</span>
+              <a href="https://doi.org/10.1038/s41592-026-03392-4" rel="noopener">Prosit-PTM learns the unseen through data augmentation for PTM discovery</a>
+              <span class="r">data-augmented model gives zero-shot PTM-site predictions from spectra</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.12.04.771361" rel="noopener">Incorporating RNA 3D Motifs into RNA secondary structure prediction</a>
-              <span class="r">joint secondary-structure and RNA 3D motif prediction via motif atlas annotations</span>
+              <a href="https://doi.org/10.64898/2026.12.10.772252" rel="noopener">Intrinsically Disordered Regions Shape the Conformational Landscape of Transcription Factor Homo-oligomerization on DNA</a>
+              <span class="r">AlphaFold3 modeling reveals domain-swap conformations in TF-DNA oligomerization</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1016/j.sbi.2026.103444" rel="noopener">Integrating artificial intelligence and physics for protein structure, dynamics, and function</a>
-              <span class="r">review of AI-physics integration for structure, dynamics and function</span>
+              <a href="https://doi.org/10.1093/procel/pwag083" rel="noopener">The interaction axis: reading and writing immune cell–cell contacts</a>
+              <span class="r">review organizes immune cell-contact interactomes using AI structure prediction</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1038/s41594-026-01935-z" rel="noopener">Amphipathic helices enable fatty acid uptake and activation by human FATP2 at ER contact sites.</a>
-              <span class="r">native MS and cryo-EM resolve amphipathic-helix uptake and catalytic modules of FATP2</span>
+              <a href="https://doi.org/10.64898/2026.10.25.761746" rel="noopener">Drag racers and long haulers: the design space of myosin-V-like motor proteins</a>
+              <span class="r">polymer model derives Pareto frontier between myosin motor speed and processivity</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1126/sciadv.aei2225" rel="noopener">Molecular insights into vectorial phosphorylation-coupled sugar transport in the bacterial phosphotransferase system.</a>
-              <span class="r">cryo-EM structures of full bacterial PTS EII complex reveal vectorial sugar phosphorylation</span>
+              <a href="https://doi.org/10.64898/2026.12.10.772916" rel="noopener">INTERSTATE: Experimentally-biased transition pathways for dynamic RNAs</a>
+              <span class="r">probing-restrained free-energy landscapes map RNA conformational transition pathways</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1101/2025.07.01.662506" rel="noopener">mRNA interactions govern the coordinated biogenesis of heteromeric membrane proteins</a>
-              <span class="r">hERG1a/1b mRNA-mRNA interactions coordinate heteromeric ion channel biogenesis</span>
+              <a href="https://doi.org/10.64898/2026.12.10.772848" rel="noopener">Virus-induced ADP-ribosylation activates a conserved immune NADase</a>
+              <span class="r">cryo-EM reveals tetramer-wide allosteric activation of antiphage NADase effector</span>
             </div>
         </div>
         <div class="backlog-cat" style="--cat: var(--c-ml-method, var(--muted));">
           <h4>ML methodology (transferable) (10)</h4>
             <div class="backlog-row">
-              <a href="https://arxiv.org/abs/2612.06801v1" rel="noopener">SEE: Size-Extrapolative Efficient Geometric Model for Structure Prediction of Amorphous Materials</a>
-              <span class="r">locality-based generative model size-extrapolates amorphous structure prediction</span>
+              <a href="https://doi.org/10.64898/2026.12.09.772523" rel="noopener">Peptide Recognition by PCSK9 Proceeds through a Peripheral Gateway rather than the Cryptic P&#39; Groove</a>
+              <span class="r">GPT trained on MD trajectories extends sampling to resolve peptide binding path</span>
             </div>
             <div class="backlog-row">
-              <a href="https://arxiv.org/abs/2612.07622v1" rel="noopener">Flow Equivariant State Space Model</a>
-              <span class="r">flow-equivariant state space model tracks moving objects in their own reference frame</span>
+              <a href="https://arxiv.org/abs/2612.18414v1" rel="noopener">Kernel Dispersing Diffusion Sampling</a>
+              <span class="r">particle-based Wasserstein flow improves mode coverage in diffusion sampling</span>
             </div>
             <div class="backlog-row">
-              <a href="https://arxiv.org/abs/2612.07777v1" rel="noopener">RNAcoder: Tokenizing RNA Structure with Local All-Atom Autoencoders</a>
-              <span class="r">all-atom RNA tokenizer encodes base pairs/dinucleotides via local autoencoders</span>
+              <a href="https://doi.org/10.1038/s41467-026-79929-0" rel="noopener">High-order tensor neural network for iteration-free structure relaxation.</a>
+              <span class="r">tensor network predicts relaxed structures in one forward pass, no iteration</span>
             </div>
             <div class="backlog-row">
-              <a href="https://arxiv.org/abs/2612.06732v1" rel="noopener">Unified Continuous Diffusion for Multimodal Modeling</a>
-              <span class="r">unified continuous diffusion for text and image eases joint multimodal training</span>
+              <a href="https://arxiv.org/abs/2612.18348v1" rel="noopener">DROVER: Diffusion-Based Routing with Verbal Preferences</a>
+              <span class="r">diffusion solver with verbal preferences, for vehicle routing not biology</span>
             </div>
             <div class="backlog-row">
-              <a href="https://arxiv.org/abs/2612.07781v1" rel="noopener">Electron Density as an Inductive Bias for Molecular Representation Learning</a>
-              <span class="r">autoencoder embeds DFT electron density as inductive bias for molecular property prediction</span>
+              <a href="https://doi.org/10.64898/2026.12.10.772846" rel="noopener">FragSift: Learning from Quantum-Scored Fragments Enables Efficient Molecular Screening</a>
+              <span class="r">GNN trained on quantum fragment scores cuts costly rescoring 33-fold</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1093/bioinformatics/btag914" rel="noopener">CAMPP: A benchmark for continuous evaluation of human phenotype prediction from shotgun metagenomic data.</a>
-              <span class="r">benchmark for phenotype prediction from metagenomic data, unrelated to proteins</span>
+              <a href="https://doi.org/10.64898/2026.12.09.772503" rel="noopener">DuoSparse: Dual-agent-guided Sparse Multi-objective Optimization for Microbial Cell Factory Design</a>
+              <span class="r">LLM analyst/reviewer agents guide sparse multi-objective strain-design search</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.12.04.771369" rel="noopener">Flow matching-based transcript assignment with EBB&amp;Flow</a>
-              <span class="r">flow matching reassigns spatial transcripts to correct cell of origin</span>
+              <a href="https://doi.org/10.64898/2026.12.06.771781" rel="noopener">When Does a Conformational Switch Become a Memory? A Dimensionless Kinetic Criterion from a Ruthenium Complex to a Circadian Clock</a>
+              <span class="r">dimensionless kinetic index unifies when conformational switches become memory</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.26434/chemrxiv.15013329/v1" rel="noopener">ChemEGAT: A Graph Attention Network for Molecular Property Prediction</a>
-              <span class="r">internal benchmark of edge-featured graph attention nets for molecular property prediction</span>
+              <a href="https://arxiv.org/abs/2612.18661v1" rel="noopener">From Diffusion to Real Time: A Character-Agnostic Recipe for Distilling Audio-Driven Talking-Head Video into Small Autoregressive Avatars</a>
+              <span class="r">distills diffusion talking-head video into a fast autoregressive avatar model</span>
             </div>
             <div class="backlog-row">
-              <a href="https://arxiv.org/abs/2612.07421v1" rel="noopener">InvDesTool: A Toolkit for Inverse Design of Inorganic Crystals</a>
-              <span class="r">toolkit unifies pretrained generators for inverse design of inorganic crystal structures</span>
+              <a href="https://doi.org/10.64898/2026.11.30.769980" rel="noopener">CreatiPhage-1.6: Scaling an autoregressive DNA language model for bacteriophages</a>
+              <span class="r">299M-parameter autoregressive DNA language model scaled for bacteriophages</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1002/adma.75951" rel="noopener">Generative Discovery of 3D Lieb‐Lattice Fluorides and Highly Birefringent Crystals</a>
-              <span class="r">closed-loop diffusion framework generates property-targeted anisotropic crystal structures</span>
-            </div>
-        </div>
-        <div class="backlog-cat" style="--cat: var(--c-wetlab-method, var(--muted));">
-          <h4>Experimental methods &amp; validation (10)</h4>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.1126/sciadv.ady1529" rel="noopener">High-throughput antibody screening with high-quality factor nanophotonics and bioprinting.</a>
-              <span class="r">nanophotonic bioprinted array screens antibody libraries at million-sensor density</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.1126/sciadv.aej3544" rel="noopener">A multimodal, correlative magnetic tweezers-TIRF platform for high-throughput single-molecule interrogations.</a>
-              <span class="r">correlative magnetic tweezers-TIRF resolves force, torque and smFRET in parallel</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.1021/acssynbio.6c00423" rel="noopener">Chimeric Ribosomal RNA Assembly Modules Allow Engineering and Expansion of Ribosome Function.</a>
-              <span class="r">chimeric E. coli ribosome with 230 swapped rRNA mutations retains 65% translation activity</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.1038/s41589-026-02405-9" rel="noopener">Rapid degradation of ribosomal proteins determines the role of r-proteins on the ribosome.</a>
-              <span class="r">targeted proteolysis plus cryo-EM dissects individual ribosomal protein roles in situ</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.12.04.771166" rel="noopener">nf-core/stampseq: a Nextflow pipeline for STAMP analysis</a>
-              <span class="r">Nextflow pipeline unifies antibody-free STAMP RNA-protein interaction analysis</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.12.05.771024" rel="noopener">Sterically Accommodated Asynchronous Co-Translocation Enables Massively Parallel Nanopore Sensing of Single-Molecule Interactions</a>
-              <span class="r">nanopore sensing via steric co-translocation, universal ligand-independent readout</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.1038/s42003-026-11314-5" rel="noopener">Retron recombineering-mediated deep mutational scanning of diverse genes at single-codon resolution in Corynebacterium glutamicum</a>
-              <span class="r">retron recombineering gives single-codon-resolution in situ DMS libraries</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.1038/s43856-026-02010-w" rel="noopener">Multi-omics-derived heart failure endotypes predict clinical heart failure progression</a>
-              <span class="r">clinical multi-omics HF subtyping, no protein design relevance</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.12.03.770054" rel="noopener">A Simplified Sequencing-by-Monovalent-Binding System Enabled by Kinetically Stabilized, Non-Extendable Nucleotides</a>
-              <span class="r">engineered polymerase and non-extendable nucleotides enable monovalent sequencing-by-binding</span>
-            </div>
-            <div class="backlog-row">
-              <a href="https://doi.org/10.1016/j.cbpa.2026.102833" rel="noopener">The expanding landscape of metalloprotein EPR: Methodological advances, biological insights, and AI-integrated analysis</a>
-              <span class="r">reviews EPR instrumentation advances and AI-integrated analysis for metalloproteins</span>
+              <a href="https://doi.org/10.64898/2026.09.15.751932" rel="noopener">Unifying molecular and reaction representations via bond-electron pretraining with LARK</a>
+              <span class="r">bond-electron pretraining unifies molecular/reaction representations, chemistry not protein</span>
             </div>
         </div>
-        <div class="backlog-cat" style="--cat: var(--c-enzyme, var(--muted));">
-          <h4>Enzyme design &amp; catalysis (10)</h4>
+        <div class="backlog-cat" style="--cat: var(--c-assembly, var(--muted));">
+          <h4>Self-assembly &amp; nanomaterials (10)</h4>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1021/jacs.6c15449" rel="noopener">Biocatalytic Asymmetric Radical Dearomatization of Electrophilic Heterocyclic and Non-Heterocyclic Arenes.</a>
-              <span class="r">evolved P450 HAT dearomatases give stereoselective radical arene dearomatization</span>
+              <a href="https://doi.org/10.1186/s12934-026-03202-8" rel="noopener">Production optimisation and biocrystallisation of functional red fluorescent protein nanoparticles in an Escherichia coli cell factory</a>
+              <span class="r">Cry1Ac scaffold drives self-assembling fluorescent protein nanoparticles in E. coli</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1021/jacs.6c21646" rel="noopener">Concise Chemoenzymatic Total Synthesis of 14-Membered Cyclophane-Type Peptides.</a>
-              <span class="r">ancestral reconstruction engineers proline hydroxylase regioselectivity for total synthesis</span>
+              <a href="https://doi.org/10.64898/2026.12.10.773055" rel="noopener">Structural characterization of the serotype-converting, temperate Shigella phage SfV</a>
+              <span class="r">cryo-EM resolves full T=7 HK97-fold capsid-to-tail architecture of phage SfV</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1021/jacs.6c14194" rel="noopener">Macromolecular Nucleoside Prodrugs Prepared via Engineered Polymerase-Catalyzed Polymerization of Nucleoside Analogues.</a>
-              <span class="r">engineered polymerase incorporates sugar-modified nucleotides into self-assembling prodrug nanoparticles</span>
+              <a href="https://doi.org/10.1038/s41467-026-79774-1" rel="noopener">Structural insights into late-stage photosystem II assembly by Psb32.</a>
+              <span class="r">cryo-EM resolves late-stage photosystem II assembly intermediates with Psb32</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1039/d6dt00266h" rel="noopener">Direct electrochemistry as a mechanistic tool for studying engineered myoglobins: implications on carbene transferase activity</a>
-              <span class="r">electrochemistry links myoglobin redox potential to carbene transferase activity</span>
+              <a href="https://arxiv.org/abs/2612.18758v1" rel="noopener">Polymer-tail-regulated self-assembly and collective dynamics of active colloids</a>
+              <span class="r">polymer-tail length tunes active-colloid self-assembly into diverse collective states</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.12.03.771014" rel="noopener">Fragment-to-lead expansion of FtsZ-binding hits reveals five druggable pockets and broad-spectrum antibacterial analogues</a>
-              <span class="r">fragment-to-lead crystal soaking finds five druggable pockets on FtsZ for new antibacterials</span>
+              <a href="https://arxiv.org/abs/2612.17966v1" rel="noopener">Ergodicity of the SAMC Sampler for Fully Packed Chain-Ring Polymer Melts</a>
+              <span class="r">proves ergodicity of self-assembly Monte Carlo sampler for chain-ring melts</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1016/j.synbio.2026.11.006" rel="noopener">De novo biosynthesis of parkeol and dihydroparkeol in Saccharomyces cerevisiae through enzyme and systems metabolic engineering</a>
-              <span class="r">active-site mutagenesis of AjPS boosts yeast parkeol titer via metabolic engineering</span>
+              <a href="https://doi.org/10.3390/applbiosci5040134" rel="noopener">The Biochemistry of Dental Enamel Remineralization: From Hydroxyapatite to Biomimetic Approaches</a>
+              <span class="r">review of self-assembling and amelogenin-derived peptides for enamel remineralization</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.12.02.770742" rel="noopener">A zinc finger decodes RNA mismatch geometry to allosterically gate coronavirus proofreading</a>
-              <span class="r">zinc finger senses RNA mismatch geometry to gate coronavirus exonuclease proofreading</span>
+              <a href="https://doi.org/10.1126/sciadv.aek9997" rel="noopener">Cyclodextrin-scaffolded covalent organic framework membranes for efficient desalination.</a>
+              <span class="r">cyclodextrin-scaffolded inside-out growth builds subnanometer-pore COF membranes</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1038/s41467-026-80070-1" rel="noopener">DNA residence time sets an upper size limit for Wadjet plasmid restriction.</a>
-              <span class="r">finite DNA residence time in Wadjet SMC sets the plasmid size restriction limit</span>
+              <a href="https://arxiv.org/abs/2612.18402v1" rel="noopener">Polydispersity manifestation on conformational properties of star polymers</a>
+              <span class="r">arm-length polydispersity increases star-polymer size and asphericity</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1038/s41598-026-80835-0" rel="noopener">The self-sufficient Aspergillus fumigatus Δ9-fatty acid desaturase SdeA requires a fused cytochrome b5 domain and hinge-dependent self-association for virulence</a>
-              <span class="r">fungal desaturase self-association mechanism, AF3 dimer model, not design</span>
+              <a href="https://doi.org/10.1021/acsnano.6c11412" rel="noopener">Linearly Polarized Near-Infrared Lanthanide Photoluminescence from Monolayer-Thickness-Controlled Double Perovskite Nanoplatelets.</a>
+              <span class="r">self-assembled perovskite nanoplatelet superlattices polarize lanthanide emission</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1021/acsomega.6c09094" rel="noopener">Adsorption of PQQ-GDH to Carbon Nanotubes: Insights from Molecular Dynamics Simulations</a>
-              <span class="r">MD of PQQ-GDH adsorbed on carbon nanotube electrodes for biosensors</span>
+              <a href="https://doi.org/10.1038/s41565-026-02337-4" rel="noopener">Assembly history shapes peptide catalysis.</a>
+              <span class="r">abstract unavailable</span>
+            </div>
+        </div>
+        <div class="backlog-cat" style="--cat: var(--c-function-design, var(--muted));">
+          <h4>Functional design: binders, therapeutics, sensors (10)</h4>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.1038/s41565-026-02355-2" rel="noopener">A fluoropeptide nanoparticle enables extracellular protein degradation through vimentin-mediated lysosomal trafficking.</a>
+              <span class="r">self-assembling fluoropeptide nanoparticle degrades extracellular proteins via vimentin</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.64898/2026.12.10.773109" rel="noopener">Engineered lymphatic-specific VEGF-C protects retinal neurons</a>
+              <span class="r">directed evolution yields VEGFR-3-selective VEGF-C sparing harmful VEGFR-2 binding</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.3389/fbioe.2026.1924893" rel="noopener">Self-folding origami as a 3D biofabrication strategy for bioengineered bacterial cellulose</a>
+              <span class="r">genetically encoded BslA-cellulose fusion drives self-folding origami biomaterial</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.26434/chemrxiv.15013806/v1" rel="noopener">A General One-Pot Strategy for Non-Symmetric Peptide Stapling via S-Alkylation and Reductive Amination</a>
+              <span class="r">one-pot Cys-Lys stapling method diversifies peptide macrocycle linkers</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.1021/jacs.6c18363" rel="noopener">Machine Learning Prioritizes Electronically Isolated Atomic Scissors to Program Parthanatos.</a>
+              <span class="r">ML-guided single-atom nanozyme with MMP-responsive peptide shell programs parthanatos</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.3389/fcimb.2026.1996024" rel="noopener">Selection and characterization of candidate DNA aptamers for detecting Entamoeba histolytica membrane proteins</a>
+              <span class="r">SELEX-derived DNA aptamers detect Entamoeba histolytica membrane proteins</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.1038/s41467-026-80286-1" rel="noopener">A full life cycle-regulated PROTAC for reducing off-tissue toxicity through dual-stimuli regulation.</a>
+              <span class="r">dual-stimuli-regulated PROTAC life cycle limits bystander off-tissue toxicity</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.3389/frlct.2026.2044521" rel="noopener">Connecting functional genomics with binder selection for Lab-on-a-Chip biosensors</a>
+              <span class="r">framework links functional genomics to binder selection for biosensors</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.64898/2026.12.11.773358" rel="noopener">A Programmable Proof-of-Concept Workflow for On-Demand CRISPR-crRNA Sequence-to-Detection Assays</a>
+              <span class="r">programmable workflow and guide-design tool for rapid CRISPR detection assays</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.64898/2026.12.09.772612" rel="noopener">Expanding the ACE-tRNA repertoire across all amino acids and stop codons enables precision and platform therapeutic nonsense suppression</a>
+              <span class="r">expanded ACE-tRNA screen enables precision nonsense-mutation suppression therapy</span>
             </div>
         </div>
         <div class="backlog-cat" style="--cat: var(--c-delivery, var(--muted));">
           <h4>Delivery, virology &amp; cell entry (10)</h4>
             <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.12.02.770558" rel="noopener">Chemical holdouts reveal limited generalization in AI-guided LNP discovery</a>
-              <span class="r">scaffold splits show ML LNP-transfection models fail on unseen lipid chemistries</span>
+              <a href="https://doi.org/10.64898/2026.06.11.731521" rel="noopener">Guiding AAV capsid library design without new viability data</a>
+              <span class="r">PLM predicts AAV capsid viability across serotypes without new data</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1021/acsnano.6c00485" rel="noopener">Anionic Lipids Modulate mRNA-Lipid Nanoparticle Immunogenicity and Confer Protection in a Mouse Model of Multiple Sclerosis.</a>
-              <span class="r">anionic lipid LNP formulation tunes mRNA vaccine immunogenicity</span>
+              <a href="https://doi.org/10.1038/s41551-026-01833-1" rel="noopener">In vivo engineering of antigen-specific T cells for CAR T cell therapy in multiple myeloma and autoimmune T cell depletion in diabetes</a>
+              <span class="r">mRNA-LNP antigen-presenting nanoparticles reprogram T cells in vivo</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1126/sciadv.aeh9672" rel="noopener">Extracellular vesicles enable circRNA delivery via in situ biogenesis and sorting</a>
-              <span class="r">engineered EV platform packages circRNA via in situ biogenesis and Snu13 sorting</span>
+              <a href="https://doi.org/10.21203/rs.3.rs-11960976/v1" rel="noopener">Single-AAV delivery of a COL4A5 minigene preserves kidney function in Alport syndrome</a>
+              <span class="r">engineered minicollagen fits single-AAV9, restores kidney function in Alport mice</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doktori.bibl.u-szeged.hu/id/eprint/13267/25/szecsko_aniko_%20PhD%20doktori%20disszert%C3%A1cio_biologia%20doktori%20iskola_repozitorium.pdf" rel="noopener">Célzott nanorészecskék vizsgálata in vitro vér-agy gát modellen</a>
-              <span class="r">Dengue-capsid-derived shuttle peptide carries anti-amyloid nanobody across BBB models</span>
+              <a href="https://doi.org/10.55041/ijsmt.v2i12.023" rel="noopener">Lipid-Based Nanocarriers for Targeted Drug Delivery</a>
+              <span class="r">generic review of lipid nanocarrier drug delivery platforms</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1126/sciadv.aej0992" rel="noopener">Anticipatory discovery of entry inhibitors against emerging viruses guided by viral phylogeny</a>
-              <span class="r">phylogeny-guided pseudotype screen anticipates entry inhibitors for emerging viruses</span>
+              <a href="https://doi.org/10.64898/2026.12.10.773062" rel="noopener">AAV-based Retinoic Acid signaling activator promotes cone photoreceptor survival in mouse models of Retinitis Pigmentosa</a>
+              <span class="r">AAV-delivered RA-signaling activator rescues cone photoreceptors across RP models</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.26434/chemrxiv.15013347/v1" rel="noopener">Redox-Responsive Degradable Cationic Nanogels Enable Enhanced Immunostimulatory Activity of Poly(I:C)</a>
-              <span class="r">redox-degradable cationic nanogels boost immunostimulatory activity of poly(I:C)</span>
+              <a href="https://doi.org/10.1016/j.nxnano.2026.100954" rel="noopener">Endosomal escape strategies in ionizable lipid nanoparticle-mediated siRNA delivery for KRAS-driven pancreatic ductal adenocarcinoma</a>
+              <span class="r">review of endosomal escape mechanisms for LNP siRNA delivery</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1021/acsnano.6c14126" rel="noopener">Metabolic Collapse Gates Hypoxia-Tolerant Type I-Dominant Photodynamic Pyroptosis for Systemic Antitumor Immunity.</a>
-              <span class="r">nanoplatform couples hypoxia-tolerant photodynamic therapy to metabolic collapse pyroptosis</span>
+              <a href="https://doi.org/10.64898/2026.12.10.772908" rel="noopener">Comparison of antibody-targeted and cancer cell membrane-coated nanoparticles for doxorubicin delivery to triple-negative breast cancer</a>
+              <span class="r">compares antibody- versus cell-membrane-coated nanoparticles for TNBC drug delivery</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1021/acsnano.6c15888" rel="noopener">Distinct Chiral Nanostructures of Graphene Quantum Dots Govern Divergent Passive and Active Enantioselective Transport across Biological Membranes</a>
-              <span class="r">chiral amino-acid-functionalized graphene quantum dot conformations tune membrane transport</span>
+              <a href="https://doi.org/10.69557/6wqvtk56" rel="noopener">Scale-Up of Nanopharmaceutical Formulations: Integrating Critical Quality Attributes, Process Analytical Technology, and Regulatory Challenges into a Decision Framework</a>
+              <span class="r">review of nanopharmaceutical scale-up quality and regulatory challenges</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.5281/zenodo.24847842" rel="noopener">Penetration depth is not partitioning: an unmeasured transport parameter for nucleic-acid nanostructures in articular cartilage</a>
-              <span class="r">critiques measurement of partition coefficient for nucleic-acid nanostructures in cartilage</span>
+              <a href="https://doi.org/10.1002/exp2.70266" rel="noopener">Targeted Delivery of siRNA by Novel Peptide‐Modified Lipid Nanoparticles for Treatment of Acute Lung Injury</a>
+              <span class="r">E-selectin peptide-targeted ionizable LNP improves lung siRNA delivery</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1126/sciadv.aej1399" rel="noopener">Bead-on-string nonmetallic nanoprobes with enhanced magnetic resonance imaging sensitivity for imaging-guided therapy of colitis.</a>
-              <span class="r">self-assembled nonmetallic bead-on-string nanoprobe improves MRI-guided colitis theranostics</span>
+              <a href="https://doi.org/10.1016/j.mtbio.2026.103935" rel="noopener">BIRC5 siRNA-encapsulated metal-phenolic nanodelivery system enhances ovarian cancer therapy by promoting apoptosis and potentiating antitumor immune response</a>
+              <span class="r">metal-phenolic self-assembled nanoparticle delivers siRNA in ovarian cancer</span>
+            </div>
+        </div>
+        <div class="backlog-cat" style="--cat: var(--c-enzyme, var(--muted));">
+          <h4>Enzyme design &amp; catalysis (10)</h4>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.1016/j.cbpa.2026.102838" rel="noopener">Ancestral sequence reconstruction as a tool to explore hidden protein functions</a>
+              <span class="r">review: ancestral sequence reconstruction reveals hidden functions for enzyme design</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.3217/mrz58-eqw73" rel="noopener">Computational De Novo Design of a polyethylene terephthalate-degrading hydrolase</a>
+              <span class="r">multi-state RFdiffusion3 active-site design of PET-degrading hydrolase, thesis</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.64898/2026.12.09.772486" rel="noopener">A Clostripain-Like Transpeptidase Enables Lasso Peptide Diversification and Peptide Macrocyclization</a>
+              <span class="r">clostripain-like transpeptidase GelP enables lasso-peptide macrocyclization chemistry</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.1038/s41467-026-80813-0" rel="noopener">The vetiver genome reveals the biosynthesis of its signature fragrance</a>
+              <span class="r">vetiver genome identifies terpene synthases/CYP450s for fragrance biosynthesis</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.3390/catal16121125" rel="noopener">Transcription Factor-Based Biosensors for Enzyme Engineering in Natural Product Biosynthesis</a>
+              <span class="r">review of transcription-factor biosensors for screening engineered enzymes</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.1126/sciadv.ael2117" rel="noopener">Turnover structures of an alkyne substrate-bound nitrogenase.</a>
+              <span class="r">cryo-EM captures nitrogenase turnover intermediate with alkyne substrate</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.1093/nar/gkag1161" rel="noopener">MIBiG 5.0: advancing biosynthetic gene cluster curation through global collaboration.</a>
+              <span class="r">MIBiG 5.0 database update curates biosynthetic gene clusters for mining</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.1021/jacs.6c16710" rel="noopener">Enzymatic Late-Stage Functionalization of the Natural Product Antibiotic Fidaxomicin and Its Shunt Metabolites</a>
+              <span class="r">enzymatic late-stage functionalization of fidaxomicin antibiotic, no design</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.64898/2026.12.10.773018" rel="noopener">Discovery of BRD1535 as a novel EfpA inhibitor and molecular insight into its mechanism of inhibition in Mycobacterium tuberculosis</a>
+              <span class="r">cryo-EM structure of new EfpA inhibitor bound in transporter vestibule</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.1021/jacs.6c18087" rel="noopener">Decoupling Stereoconvergence from Substrate Racemization: Pseudo-Dynamic Kinetic Resolution of Sulfinamides.</a>
+              <span class="r">achiral catalyst achieves pseudo-dynamic kinetic resolution of sulfinamides</span>
+            </div>
+        </div>
+        <div class="backlog-cat" style="--cat: var(--c-wetlab-method, var(--muted));">
+          <h4>Experimental methods &amp; validation (10)</h4>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.64898/2026.12.07.771828" rel="noopener">HighBot: a vision-guided automated platform for peptide disulfide cyclization</a>
+              <span class="r">vision-guided robot automates colorimetric endpoint for peptide disulfide cyclization</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.1038/s41592-026-03388-0" rel="noopener">Deep learning-enabled label-free multimodal volumetric imaging of intracellular dynamics and metabolism in live cells.</a>
+              <span class="r">multimodal label-free imaging jointly maps live-cell motion and metabolism</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.1021/acssynbio.6c00635" rel="noopener">Barcoded-Plasmid DNA Library Construction for Recording Cell Lineage Tracing Enabled by a Scalable and Modular Biofoundry-Based Automated Robotic Pipeline.</a>
+              <span class="r">robotic biofoundry pipeline scales barcoded plasmid library construction</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.1021/jacs.6c19728" rel="noopener">Ligand-Directed Albumin Remodeling Expands Nanoparticle-Based Plasma Proteomics</a>
+              <span class="r">small-molecule ligands remodel albumin nanoparticle corona for proteomics</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.64898/2026.12.09.772482" rel="noopener">Benchmarking oxygen-independent fluorescent reporters in Porphyromonas gingivalis: eUnaG2 and its tandem derivative enable single-cell and biofilm imaging</a>
+              <span class="r">benchmarks oxygen-independent bilirubin-binding reporters for anaerobe imaging</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.1093/bioadv/vbag377" rel="noopener">CORAL: Accurate annotation of compact genomes using long-read RNA-seq, demonstrated in Oikopleura dioica</a>
+              <span class="r">long-read RNA-seq workflow annotates compact eukaryotic genomes</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.64898/2026.12.09.772708" rel="noopener">Lipofected mRNAs are spliced in human cells</a>
+              <span class="r">lipofected mRNAs undergo canonical splicing, implications for mRNA therapeutics</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://arxiv.org/abs/2612.18462v1" rel="noopener">Mechanical tension and conformational switching jointly govern programmed -1 ribosomal frameshifting</a>
+              <span class="r">kinetic theory unifies force and conformational switching in ribosomal frameshifting</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.64898/2026.12.10.772913" rel="noopener">Structural insights into the mechanical coupling of Kinesin-3s</a>
+              <span class="r">structural basis for loop-8 tuning of kinesin-3 motor activity</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.64898/2026.12.10.772811" rel="noopener">Native mass spectrometry reveals conformational selectivity of a small molecule designed to target a folding intermediate of the cellular prion protein</a>
+              <span class="r">native MS resolves prion folding intermediate bound to small molecule</span>
             </div>
         </div>
         <div class="backlog-cat" style="--cat: var(--c-immunogen, var(--muted));">
-          <h4>Immunogen engineering &amp; vaccines (6)</h4>
+          <h4>Immunogen engineering &amp; vaccines (7)</h4>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1093/oxfimm/iqag018" rel="noopener">Integrative genomics and AI-driven epitope mapping for rapid vaccine target discovery in outbreak settings</a>
-              <span class="r">proposes composite readiness score for AI-driven outbreak vaccine epitope prioritization</span>
+              <a href="https://doi.org/10.3389/fimmu.2026.1898572" rel="noopener">AZD5315 vaccine candidate induces strong and protective immunity against heterologous H7N9 influenza virus challenge in mice and ferrets</a>
+              <span class="r">mRNA-LS lumazine-synthase scaffolded H7N9 vaccine, strong immunogenicity in mice</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1038/s41467-026-80573-x" rel="noopener">Cancer nanovaccine derived from chemotherapy-treated tumor cell vesicles with spherical nucleic acids adjuvant</a>
-              <span class="r">spherical nucleic acid adjuvant on tumor-vesicle nanovaccine boosts cross-presentation</span>
+              <a href="https://doi.org/10.1002/adhm.72075" rel="noopener">Cell‐Mimetic Nanovaccine With CAR‐Inspired Membrane Anchoring Reprograms Dendritic Cell Trafficking for Potent Glioblastoma Immunotherapy</a>
+              <span class="r">CAR-like scFv-anchored tumor-membrane nanovaccine redirects dendritic cell trafficking</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1126/sciadv.aeh4394" rel="noopener">Bioengineered nanovesicles potentiate CAR-T therapy in myeloma via antigen reinforcement, TIGIT blockade, and STING activation.</a>
-              <span class="r">nanovesicle displays BCMA/GPRC5D/TIGIT antigens to reinforce CAR-T recognition of myeloma</span>
+              <a href="https://doi.org/10.3389/fimmu.2026.1949380" rel="noopener">Beyond empiricism: a host- and pathogen-centric framework for rational vaccine adjuvant design and reverse translation</a>
+              <span class="r">proposes host/pathogen-centric rational framework for vaccine adjuvant design</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1126/sciadv.aeg3832" rel="noopener">The clonal and transcriptional architecture underlying human T cell diversity and memory.</a>
-              <span class="r">single-cell TCR/transcriptome mapping of human T cell clonal memory architecture</span>
+              <a href="https://doi.org/10.3389/fimmu.2026.2023475" rel="noopener">Env genetic diversity is associated with heterogeneous broadly neutralizing antibody susceptibility in vertically acquired HIV-1 subtype C in Mozambican infants</a>
+              <span class="r">HIV Env diversity in infants shapes predicted bNAb susceptibility</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.64898/2026.12.04.771447" rel="noopener">Antiviral T Cell-Targeted Immunotherapy for the Treatment of Long COVID</a>
-              <span class="r">T cell-targeted immunotherapy reverses exhaustion phenotypes in a Long COVID mouse model</span>
+              <a href="https://doi.org/10.3389/fimmu.2026.1979537" rel="noopener">Expanding the antigenic universe: how non-canonical translation and the dark genome reshape cancer immunotherapy</a>
+              <span class="r">review maps dark-genome non-canonical translation events to tumor antigenicity</span>
             </div>
             <div class="backlog-row">
-              <a href="https://doi.org/10.1080/22221751.2026.2769731" rel="noopener">Advances in chikungunya fever prevention and control: antiviral therapeutics, vaccine development and integrated intervention strategies</a>
-              <span class="r">chikungunya epidemiology and antiviral/vaccine review, no design content</span>
+              <a href="https://doi.org/10.64898/2026.12.07.771838" rel="noopener">Recognition of MGAT5-dependent glycan structures on target cells is required for antibody-enhanced trogocytosis and infection enhancement by anti-HIV broadly neutralizing antibodies</a>
+              <span class="r">glycan recognition drives antibody-enhanced HIV trogocytosis by bNAbs</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.1080/21505594.2026.2775703" rel="noopener">Acinetobacter baumannii vaccine development: Preclinical evidence, translational challenges, and an integrated Persist–Resist–Inflame framework</a>
+              <span class="r">proposes antigen-prioritization framework for Acinetobacter baumannii vaccine design</span>
+            </div>
+        </div>
+        <div class="backlog-cat" style="--cat: var(--c-design-method, var(--muted));">
+          <h4>De novo design methodology (2)</h4>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.3390/ijms272411250" rel="noopener">Engineering Compactness: Generative AI and Structural Biology in Protein Truncation</a>
+              <span class="r">review of generative AI and inverse folding for protein miniaturization</span>
+            </div>
+            <div class="backlog-row">
+              <a href="https://doi.org/10.64898/2026.12.10.772807" rel="noopener">A comparative structural framework for channelrhodopsin assembly and functional tuning</a>
+              <span class="r">cryo-EM of 10 channelrhodopsins reveals structural basis for functional tuning</span>
             </div>
         </div>
     </div>
@@ -681,16 +699,16 @@ Junteng Li, Zhihong You<span class="sep">·</span>    arXiv<span class="sep">·<
 </section>
 
 <div class="run-record">
-  <span><b>742</b> fetched</span><span class="sep">→</span>
-  <span><b>721</b> new</span><span class="sep">→</span>
-  <span><b>201</b> screened</span><span class="sep">→</span>
+  <span><b>988</b> fetched</span><span class="sep">→</span>
+  <span><b>961</b> new</span><span class="sep">→</span>
+  <span><b>265</b> screened</span><span class="sep">→</span>
   <span><b>10</b> picks</span>
-    <span>arxiv 193</span>
-    <span class="warn">biorxiv 129 low</span>
-    <span class="warn">medrxiv 15 low</span>
-    <span>openalex 246</span>
-    <span>pubmed 159</span>
-  <span>7 Dec 08:29 UTC</span>
+    <span>arxiv 214</span>
+    <span class="warn">biorxiv 182 low</span>
+    <span class="warn">medrxiv 19 low</span>
+    <span>openalex 417</span>
+    <span>pubmed 156</span>
+  <span>14 Dec 08:25 UTC</span>
 </div>
 
 
